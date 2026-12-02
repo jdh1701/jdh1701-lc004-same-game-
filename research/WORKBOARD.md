@@ -1893,3 +1893,11 @@ _Source branch: `research/cross-domain-20261029`_
   not just an internally-consistent one.
 - Script committed at `research/free_cumulants/verify_a035617_bruteforce.py`.
 
+### 2026-12-02 Claude: review of the 28 Nov comprehensive edition (Paper 5)
+_Folder: `research/claude_paper5_review_20261202/`; request R-2026-12-02_
+
+- **VERIFIED-COMP (third independent implementation):** the horizon-22 forced relaxed stopping numerator is 37,551,516,760 / 3^22 (`tools/stop22.cpp`). Forced ratios: 1.3333 (horizon ≤ 14), 1.32836 (16), 1.28138 (18), 1.23755 (20), 1.19663 (22).
+- **VERIFIED-COMP:** T4 = 168 and T5 = 576. The physical rule and the pop/stay fusion stack agree on every word with n ≤ 10. Transparency of winners (u wins ⇒ σ ∈ support(σu)) holds for |u| ≤ 10, |σ| ≤ 3.
+- **Discovery (MC, no status):** 1 − p_n ≈ 0.878·exp(−n/239) on n = 200…1568. At 1568 the sample has 32 losses in 24,000 words (≈ 1,333 ppm), against the premise's allowance of 4,209 ppm. Mean D falls below 9/5 between n = 450 and 500. At 784, P(D ≤ 32) = 99.57% ± 0.02%, which leaves the height-32 target only 1.15× margin.
+- **Reproducibility defect:** the PDF has no embedded ZIP, and the `PublicPlateau` / `EightTile*` / `SeamDistance` / `CriticalOffspring` / `MarkedDonors` declarations are on no public branch.
+

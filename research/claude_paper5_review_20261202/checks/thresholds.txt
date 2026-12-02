@@ -1,0 +1,19 @@
+18:A clean Lean 4.19.0 build proves that a losing fraction of at most 4,209 per million at
+124:If the loss fraction is at most 0.004209, the right side is at most 1.799905. The
+128:                                   995791 · 31568 ≤ 1000000 · W1568(3).
+523:                                  997070 · 31568 ≤ 1000000 W1568 (3).                                (1.1)
+525:Equivalently, at most 2,930 of every million length-1,568 words lose. Once the premise is supplied, the
+526:checked four-letter argument bounds the mean minimum residue by 1.499995, and a checked transfer
+535:Better preliminary arithmetic allows 2,973 losses per million with the same elementary four-letter policy.
+536:An independent eight-letter enumeration produces a proposed ceiling of 3,488 with the refined arithmetic.
+1032:Eq. (4.1) gives 1.499995. The end-to-end four-letter terminal and its clean kernel build prove this
+1071:3,488 losses per million. The new Lean module EightLetterNumbers.lean checks the envelope, the
+1390:997070/106 of the whole word population, using the exact complement identity. The fresh Lean list
+1657:   SharpFourLetter                   End-to-end 2,930-per-million criterion and public count wrapper
+1658:                                     checked at the pinned head; new 2,973 arithmetic belongs to a
+1686:   CylinderCover,                    Fresh checked disjoint-count interface and exact 3,488 candidate
+1702:    (wins : 997070 * 3^rawLen <=
+2503:The existing end-to-end Lean run verifies full growth conditional on at most 2,930 losses per million
+2505:2,973 per million by a sharper cutoff. It charges 493 per losing board and at most 34,184 per million in
+2508:envelope, the power comparison and the integer aggregation. The combined Mathlib terminal at 2,973
+15413:corresponding sufficient loss bound rises from 2,930 to 3,538 per million. The threshold is conditional; it is not

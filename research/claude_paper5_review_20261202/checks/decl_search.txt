@@ -1,0 +1,28 @@
+git grep over all refs/remotes at 2026-12-02T19:07:21Z, main=71145023
+== full_of_mean_nine_fifths
+(no match on any branch)
+== PublicPlateau
+(no match on any branch)
+== EightTileMoment
+(no match on any branch)
+== EightTileTable
+(no match on any branch)
+== SeamDistance
+(no match on any branch)
+== EndpointClassMass
+(no match on any branch)
+== EightHalfTail
+(no match on any branch)
+== CriticalOffspring
+(no match on any branch)
+== MarkedDonors
+(no match on any branch)
+== FullTernaryGrowth
+refs/remotes/origin/publication/lean-certificates-20261122:research/finite_block_growth_20261122/AdaptiveRates.lean
+refs/remotes/origin/publication/lean-certificates-20261122:research/finite_block_growth_20261122/FiniteBlock.lean
+refs/remotes/origin/publication/lean-certificates-20261122:research/finite_block_growth_20261122/RawGrowth.lean
+refs/remotes/origin/publication/lean-certificates-20261122:research/finite_block_growth_20261122/SparseRepair.lean
+refs/remotes/origin/research/finite-block-growth-20261122:research/finite_block_growth_20261122/AdaptiveRates.lean
+refs/remotes/origin/research/finite-block-growth-20261122:research/finite_block_growth_20261122/FiniteBlock.lean
+refs/remotes/origin/research/finite-block-growth-20261122:research/finite_block_growth_20261122/RawGrowth.lean
+refs/remotes/origin/research/finite-block-growth-20261122:research/finite_block_growth_20261122/SparseRepair.lean

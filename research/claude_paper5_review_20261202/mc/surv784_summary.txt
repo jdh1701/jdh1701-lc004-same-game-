@@ -1,0 +1,25 @@
+n=784, survival P(D>h) from 40000 samples (surv784a/b.txt)
+h=  0  P(D>h)=0.03105  (count 1242)
+h=  1  P(D>h)=0.02658  (count 1063)
+h=  2  P(D>h)=0.02417  (count 967)
+h=  4  P(D>h)=0.02075  (count 830)
+h=  8  P(D>h)=0.01645  (count 658)
+h= 12  P(D>h)=0.01298  (count 519)
+h= 16  P(D>h)=0.01018  (count 407)
+h= 24  P(D>h)=0.00655  (count 262)
+h= 32  P(D>h)=0.00400  (count 160)
+h= 40  P(D>h)=0.00237  (count 95)
+h= 48  P(D>h)=0.00165  (count 66)
+h= 64  P(D>h)=0.00068  (count 27)
+h= 80  P(D>h)=0.00025  (count 10)
+h= 96  P(D>h)=0.00005  (count 2)
+h=128  P(D>h)=0.00003  (count 1)
+
+Old allocation (review p.4): targets P(D>0)<=4%, P(D>32)<=0.5%, P(D>64)<=0.125%, tail(>300)<=85ppm.
+  Pooled 100k samples: P(D>0)=0.0327, P(D>32)=0.00434, P(D>64)=0.00063.  Height-32 margin is only 1.15x (about 2 s.e.).
+
+Suggested allocation reusing the UNCONDITIONAL Lean tail P(D>280)<=419e-6 (review p.4):
+  E[D] <= 16*P(D>0) + 32*P(D>16) + 48*P(D>48) + 184*P(D>96) + 504*P(D>280)
+  targets P(D>0)<=5%, P(D>16)<=1.5%, P(D>48)<=0.33%, P(D>96)<=100ppm, P(D>280)<=419ppm (proved) -> bound 1.6680 <= 1.8
+  empirical margins: h=0: 1.61x, h=16: 1.47x, h=48: 2.00x, h=96: 2.00x
+  (h=96 rests on only 2 sampled events; treat its margin as unknown and sample further before committing.)

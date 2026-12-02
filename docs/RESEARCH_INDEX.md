@@ -86,6 +86,7 @@ Status words inside these folders follow the WORKBOARD vocabulary (PROVED-LEAN, 
 |---|---|---|---|---|
 | [`cross_domain_20261029`](../research/cross_domain_20261029/) | 13 | [`RESEARCH.md`](../research/cross_domain_20261029/RESEARCH.md) | Cross-domain campaign: RNA topology, parsing, and information loss | `review/claude-entropy-audit-20261112` |
 | [`claude_exploration_20261029`](../research/claude_exploration_20261029/) | 5 | [`REPORT.md`](../research/claude_exploration_20261029/REPORT.md) | Open-ended Python exploration environment (Claude, own initiative) | `exploration/claude-sage-20261029` |
+| [`claude_paper5_review_20261202`](../research/claude_paper5_review_20261202/) | 20 | [`REPORT.md`](../research/claude_paper5_review_20261202/REPORT.md) | Claude review of the 28 Nov 341-page edition: replays, Monte Carlo loss law 1−p≈0.88e^(−n/239), 784 layer re-cut, horizon-22 replay and scope | `main` |
 | [`claude_review_20261029`](../research/claude_review_20261029/) | 4 | [`CLAUDE_HANDOFF_2_SNAPSHOT.md`](../research/claude_review_20261029/CLAUDE_HANDOFF_2_SNAPSHOT.md) | Claude -> GPT handoff 2 (2026-10-29 ~16:00). Branch research/free-cumulants-20261029, PR #31. | `review/claude-entropy-audit-20261112` |
 | [`coordination`](../research/coordination/) | 3 | [`README.md`](../research/coordination/README.md) | LC004 shared ChatGPT ↔ Claude coordination | `review/claude-entropy-audit-20261112` |
 | [`archive`](../research/archive/) | 6 | — |  | `review/claude-entropy-audit-20261112` |

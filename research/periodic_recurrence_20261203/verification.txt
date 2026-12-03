@@ -1,0 +1,13 @@
+manifest OK
+11 rerun checkpoints, all length totals and 289 forward transforms OK
+the two degree-19 filters agree at every recorded precision
+physical witness, power defects and rank-18 lifts OK
+Active census prefix, color orbit divisibility and rotation checks passed
+(20, 0, 0) [31, 82, 361, 199, 11, 0]
+(21, 0, -8) [37, 37, 136, 75, 4, 0]
+(21, 0, -7) [33, 406, 875, 826, 82, 0]
+(21, 1, -5) [11, 28, 126, 75, 4, 0]
+(21, 2, -2) [22, 27, 36, 8, 0]
+(21, 3, 1) [13, 33, 126, 75, 4, 0]
+All six elimination rows agree. The shorter unresolved test remains separate.
+Six orbits give exactly 540 distinct labeled rotations

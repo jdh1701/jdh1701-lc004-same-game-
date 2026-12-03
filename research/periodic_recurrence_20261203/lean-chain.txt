@@ -1,0 +1,30 @@
+Selected output from the successful GitHub Actions job on 2026-12-03 (UTC)
+https://github.com/jdh1701/jdh1701-lc004-same-game-/actions/runs/47178810150/job/144512001803
+commit 83e0eb39dac973a414b762187e443cc075fb69b3
+Workflow .github/workflows/periodic-repair.yml
+This is an excerpt. Follow the job link for the complete build transcript.
+2026-12-03T18:53:20.4381736Z Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+2026-12-03T18:55:21.8467241Z Checking research/periodic_recurrence_20261203/Arithmetic.lean
+2026-12-03T18:55:27.6835516Z 'LC004.PeriodicArithmetic.order_from_exclusions' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-03T18:55:27.6836323Z 'LC004.PeriodicArithmetic.quadratic_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-03T18:55:27.6837087Z 'LC004.PeriodicArithmetic.trace_obstruction' depends on axioms: [propext, Quot.sound]
+2026-12-03T18:55:27.6837733Z 'LC004.PeriodicArithmetic.order_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-03T18:55:27.7704517Z Checking research/periodic_recurrence_20261203/PeriodicRepair.lean
+2026-12-03T18:56:48.9024538Z 'LC004.PeriodicRepair.project_win' depends on axioms: [propext, Quot.sound]
+2026-12-03T18:56:48.9025695Z 'LC004.PeriodicRepair.active_square_counterexample' depends on axioms: [propext, Quot.sound]
+2026-12-03T18:56:48.9026688Z 'LC004.PeriodicRepair.all_from_six' depends on axioms: [propext, Quot.sound]
+2026-12-03T18:56:48.9027594Z 'LC004.PeriodicRepair.no_single_deletion' depends on axioms: [propext, Quot.sound]
+2026-12-03T18:56:48.9028493Z 'LC004.PeriodicRepair.cube_loses' depends on axioms: [propext, Quot.sound]
+2026-12-03T18:56:48.9029354Z 'LC004.PeriodicRepair.spectrum' depends on axioms: [propext, Quot.sound]
+2026-12-03T18:56:48.9030216Z 'LC004.PeriodicRepair.every_length' depends on axioms: [propext, Quot.sound]
+2026-12-03T18:56:48.9031109Z 'LC004.PeriodicRepair.two_edits' depends on axioms: [propext, Quot.sound]
+2026-12-03T18:56:48.9031982Z 'LC004.PeriodicRepair.repair_square' depends on axioms: [propext, Quot.sound]
+2026-12-03T18:56:48.9032862Z 'LC004.PeriodicRepair.repair_cube' depends on axioms: [propext, Quot.sound]
+2026-12-03T18:56:48.9033914Z 'LC004.PeriodicRepair.repair_fifth' depends on axioms: [propext, Quot.sound]
+2026-12-03T18:56:49.1419690Z Checking research/periodic_recurrence_20261203/ReturnChain.lean
+2026-12-03T18:56:52.9361022Z 'LC004.ReturnChain.close' depends on axioms: [propext, Quot.sound]
+2026-12-03T18:56:53.4579398Z 1728 recorded files: 0 changed, 0 missing
+2026-12-03T18:56:54.2827572Z manifest OK
+2026-12-03T18:56:54.2828805Z 11 rerun checkpoints, all length totals and 289 forward transforms OK
+2026-12-03T18:56:54.2829695Z the two degree-19 filters agree at every recorded precision
+2026-12-03T18:56:54.2830521Z physical witness, power defects and rank-18 lifts OK

@@ -9,6 +9,9 @@ def lines(name):return (root/name).read_text().splitlines()
 def table(name):return [tuple(map(int,x.split())) for x in lines(name)]
 a=table('active27.txt')
 assert [n for n,f in a]==list(range(1,28))
+assert a==table('active27-second.txt')
+assert lines('root-formula.log')[-1]=='both scalar columns agree through 12'
+assert lines('root-formula.log')[:6] and all(x.endswith('least power 4 minima [0, 9, 6, 7]') for x in lines('root-formula.log')[:6])
 assert a[:25]==table('audit/active25.log')
 assert a[:26]==table('active26.txt')==table('active26-second.txt')
 assert a[-2:]==[(26,1632988624257),(27,4927734943185)]

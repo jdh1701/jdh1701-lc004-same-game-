@@ -1,0 +1,5 @@
+All ternary roots of lengths 1..6, m=1..5: {'winning_blocks': 2607, 'nonzero_residues': 6120, 'empty_reduced_prefixes': 1644}
+root 010112102011022 m 4 heights, prior, new universal, witness-specific: ([11, 9, 6], 360, 119, 42)
+all physical phases and nonzero cut lengths checked: 885
+root 2021210010010120121000120121000200222 m 8 heights, prior, new universal, witness-specific: ([13, 8, 18, 5, 18, 13, 23], 4144, 1181, 184)
+all physical phases and nonzero cut lengths checked: 10915

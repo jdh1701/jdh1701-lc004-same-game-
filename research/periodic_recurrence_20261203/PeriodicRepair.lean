@@ -260,4 +260,106 @@ theorem spectrum (k : Nat) (hk : 0 < k) :
 
 #print axioms spectrum
 
+
+/-- A double read is the union of the identity and the one-letter relation.
+The proper-stack hypothesis excludes two consecutive old equal cells. -/
+theorem pair_iff (a : Fin q) (s v t : List (Fin q)) (hs : FusionProper s) :
+    FusionEval s (a :: a :: v) t ↔ FusionEval s v t ∨ FusionEval s (a :: v) t := by
+  constructor
+  · intro h
+    cases h with
+    | push _ hn h =>
+      cases h with
+      | push _ hn' _ => exact (hn' rfl).elim
+      | pop _ h => exact Or.inl h
+      | stay _ h => exact Or.inr (FusionEval.push a hn h)
+    | pop _ h =>
+      cases h with
+      | push _ _ h => exact Or.inl h
+      | pop _ _ => exact (hs.1 rfl).elim
+      | stay _ _ => exact (hs.1 rfl).elim
+    | stay _ h => exact Or.inr h
+  · rintro (h|h)
+    · exact fusionEval_append (fusionEval_pair_loop s a) h
+    · cases h with
+      | push _ hn h => exact FusionEval.push a hn (FusionEval.stay a h)
+      | pop _ h => exact FusionEval.stay a (FusionEval.pop a h)
+      | stay _ h => exact FusionEval.stay a (FusionEval.stay a h)
+
+theorem triple_iff (a : Fin q) (s v t : List (Fin q)) (hs : FusionProper s) :
+    FusionEval s (a :: a :: a :: v) t ↔ FusionEval s (a :: a :: v) t := by
+  rw [pair_iff a s (a :: v) t hs]
+  exact ⟨fun h => h.elim (fun h1 => (pair_iff a s v t hs).mpr (Or.inr h1)) id, Or.inr⟩
+
+theorem cap_iff (a : Fin q) (s v t : List (Fin q)) (hs : FusionProper s) (b : Nat) :
+    FusionEval s (List.replicate (b+2) a ++ v) t ↔ FusionEval s (a :: a :: v) t := by
+  induction b with
+  | zero => rfl
+  | succ b ih =>
+    have h := triple_iff a s (List.replicate b a ++ v) t hs
+    simp only [List.replicate_succ, List.cons_append] at ih ⊢
+    exact h.trans ih
+
+def SameAction (x y : List (Fin q)) :=
+  ∀ s t, FusionProper s → (FusionEval s x t ↔ FusionEval s y t)
+
+theorem same_append {a b c d : List (Fin q)} (h : SameAction a b) (g : SameAction c d) :
+    SameAction (a ++ c) (b ++ d) := by
+  intro s t hs
+  constructor
+  · intro f
+    obtain ⟨m,u,v⟩ := fusionEval_split f
+    exact fusionEval_append ((h s m hs).mp u) ((g m t (fusionEval_preserves_proper u hs)).mp v)
+  · intro f
+    obtain ⟨m,u,v⟩ := fusionEval_split f
+    exact fusionEval_append ((h s m hs).mpr u) ((g m t (fusionEval_preserves_proper u hs)).mpr v)
+
+theorem same_copies {x y : List (Fin q)} (h : SameAction x y) (k : Nat) :
+    SameAction (copies x k) (copies y k) := by
+  induction k with
+  | zero => exact fun _ _ _ => Iff.rfl
+  | succ k ih => exact same_append h ih
+
+def family (b : Nat) : List (Fin 3) :=
+  [0,1,0,1,1,2,1,0,2,0,1,1,0] ++ List.replicate (b+2) 2
+
+theorem family_spectrum (b k : Nat) (hk : 0 < k) :
+    RawMaxErases (copies (family b) k) [] ↔ k = 4 ∨ 6 ≤ k := by
+  have cap : SameAction (List.replicate (b+2) (2 : Fin 3)) [2,2] := by
+    intro s t hs
+    simpa only [List.append_nil] using cap_iff 2 s [] t hs b
+  have h : SameAction (family b) seed :=
+    same_append (a := ([0,1,0,1,1,2,1,0,2,0,1,1,0] : List (Fin 3)))
+      (b := [0,1,0,1,1,2,1,0,2,0,1,1,0]) (fun _ _ _ => Iff.rfl) cap
+  exact (raw_max_win_iff_fusionEval _).trans ((same_copies h k [] [] trivial).trans
+    ((raw_max_win_iff_fusionEval _).symm.trans (spectrum k hk)))
+
+theorem every_length (n : Nat) (hn : 15 ≤ n) :
+    ∃ w : List (Fin 3), w.length = n ∧
+      ∀ k : Nat, 0 < k → (RawMaxErases (copies w k) [] ↔ k = 4 ∨ 6 ≤ k) := by
+  refine ⟨family (n-15), ?_, family_spectrum (n-15)⟩
+  simp only [family, List.length_append, List.length_cons, List.length_nil, List.length_replicate]
+  omega
+
+theorem two_edits : RawMaxErases ((seed.eraseIdx 5).eraseIdx 1) [] := by
+  apply guided_win _ 67
+  decide +kernel
+
+theorem repair_square : RawMaxErases ((copies seed 2).eraseIdx 5) [] := by
+  apply guided_win _ 16393
+  decide +kernel
+
+theorem repair_cube : RawMaxErases ((copies seed 3).eraseIdx 1) [] := by
+  apply guided_win _ 8456199
+  decide +kernel
+
+theorem repair_fifth : RawMaxErases ((copies seed 5).eraseIdx 1) [] := by
+  apply guided_win _ 619582687248
+  decide +kernel
+
+#print axioms every_length
+#print axioms two_edits
+#print axioms repair_square
+#print axioms repair_cube
+#print axioms repair_fifth
 end LC004.PeriodicRepair

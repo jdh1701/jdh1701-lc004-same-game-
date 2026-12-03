@@ -56,7 +56,7 @@ theorem accepts_iff (w s : List (Fin q)) :
     rw [accepts]
     by_cases h : s.head? = some a
     · obtain ⟨t,rfl⟩ := List.head?_eq_some_iff.mp h
-      rw [if_pos rfl, Bool.or_eq_true, ih, ih]
+      rw [if_pos h, Bool.or_eq_true, ih, ih]
       constructor
       · rintro (hp | hs)
         · exact FusionEval.pop a hp

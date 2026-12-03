@@ -1,0 +1,5 @@
+r=21 p=5 n=27 factor=1 s=0 t=-8 assignments=1220703125 mod5=37 mod25=37 mod125=136 mod625=75 mod3125=4 mod15625=0 excluded
+r=21 p=5 n=27 factor=1 s=0 t=-7 assignments=1220703125 mod5=33 mod25=406 mod125=875 mod625=826 mod3125=82 mod15625=0 excluded
+r=21 p=5 n=27 factor=1 s=1 t=-5 assignments=1220703125 mod5=11 mod25=28 mod125=126 mod625=75 mod3125=4 mod15625=0 excluded
+r=21 p=5 n=27 factor=1 s=2 t=-2 assignments=1220703125 mod5=22 mod25=27 mod125=36 mod625=8 mod3125=0 excluded
+r=21 p=5 n=27 factor=1 s=3 t=1 assignments=1220703125 mod5=13 mod25=33 mod125=126 mod625=75 mod3125=4 mod15625=0 excluded

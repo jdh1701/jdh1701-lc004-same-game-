@@ -1,0 +1,23 @@
+Selected output from the successful GitHub Actions job on 2026-12-03 (UTC)
+https://github.com/jdh1701/jdh1701-lc004-same-game-/actions/runs/47176251093/job/144502798292
+commit 1f2fcde3758ea2ceaed73919ff28f7bc2378f89d
+Workflow .github/workflows/periodic-repair.yml
+This is an excerpt. Follow the job link for the complete build transcript.
+2026-12-03T18:39:41.2515062Z Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+2026-12-03T18:41:17.6014968Z Checking research/periodic_recurrence_20261203/Arithmetic.lean
+2026-12-03T18:41:22.1059723Z 'LC004.PeriodicArithmetic.order_from_exclusions' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-03T18:41:22.1060314Z 'LC004.PeriodicArithmetic.quadratic_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-03T18:41:22.1060950Z 'LC004.PeriodicArithmetic.trace_obstruction' depends on axioms: [propext, Quot.sound]
+2026-12-03T18:41:22.1062148Z 'LC004.PeriodicArithmetic.order_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-03T18:41:22.1590366Z Checking research/periodic_recurrence_20261203/PeriodicRepair.lean
+2026-12-03T18:42:27.4495444Z 'LC004.PeriodicRepair.project_win' depends on axioms: [propext, Quot.sound]
+2026-12-03T18:42:27.4496033Z 'LC004.PeriodicRepair.active_square_counterexample' depends on axioms: [propext, Quot.sound]
+2026-12-03T18:42:27.4496532Z 'LC004.PeriodicRepair.all_from_six' depends on axioms: [propext, Quot.sound]
+2026-12-03T18:42:27.4497005Z 'LC004.PeriodicRepair.no_single_deletion' depends on axioms: [propext, Quot.sound]
+2026-12-03T18:42:27.4497427Z 'LC004.PeriodicRepair.cube_loses' depends on axioms: [propext, Quot.sound]
+2026-12-03T18:42:27.4497786Z 'LC004.PeriodicRepair.spectrum' depends on axioms: [propext, Quot.sound]
+2026-12-03T18:42:27.8890351Z 1728 recorded files: 0 changed, 0 missing
+2026-12-03T18:42:28.4086514Z manifest OK
+2026-12-03T18:42:28.4086852Z 11 rerun checkpoints, all length totals and 289 forward transforms OK
+2026-12-03T18:42:28.4087203Z the two degree-19 filters agree at every recorded precision
+2026-12-03T18:42:28.4087500Z physical witness, power defects and rank-18 lifts OK

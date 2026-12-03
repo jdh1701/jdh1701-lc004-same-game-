@@ -1,0 +1,15 @@
+validated batches, mass, pointed divisibility, W and repeated rows 38 files 2132 batches
+inverted and re-lifted 289 entries
+j 5 first 10 27 matches; 0 extra; 2 beyond replay
+j 5 first 60 27 matches; 0 extra; 2 beyond replay
+j 6 first 22 20 matches; 5 extra; 0 beyond replay
+j 6 first 132 20 matches; 5 extra; 0 beyond replay
+j 7 first 42 16 matches; 7 extra; 0 beyond replay
+j 7 first 252 16 matches; 7 extra; 0 beyond replay
+j 8 first 86 12 matches; 9 extra; 0 beyond replay
+j 8 first 516 12 matches; 9 extra; 0 beyond replay
+j 9 first 170 6 matches; 13 extra; 0 beyond replay
+j 9 first 1020 6 matches; 13 extra; 0 beyond replay
+n36 [0, 3, 42463332, 10871650944, 761281397262, 20550041176320, 252678940209144, 1548092528205840, 4987263318385068, 8741287241790648, 8527692007074744, 4706690491787400, 1486806609793176, 269799173927640, 27708048346464, 1526955043464, 39853336284, 372748176, 524292]
+four-cyclic-run formula verified at all k=4..32
+all cyclic columns match wstat at n=4..19

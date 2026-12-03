@@ -1,0 +1,6 @@
+box 1..8: words tested 88208, wins 10536, mismatches on D=0: 0
+  sheet D=-2: 17136 words, 0 wins
+  sheet D=-1: 17892 words, 0 wins
+  sheet D=0: 18152 words, 10536 wins
+  sheet D=1: 17892 words, 0 wins
+  sheet D=2: 17136 words, 0 wins

@@ -1,0 +1,3 @@
+mod 49 rank 18 trace 33 vector [33, 9, 21, 14, 43, 4, 20, 35, 32, 29, 37, 30, 16, 40, 34, 6, 2, 30]
+mod 343 rank 18 trace 82 vector [82, 9, 266, 308, 92, 102, 216, 231, 130, 323, 282, 79, 310, 187, 132, 104, 2, 128]
+degree 18 excluded given the base sieve and census

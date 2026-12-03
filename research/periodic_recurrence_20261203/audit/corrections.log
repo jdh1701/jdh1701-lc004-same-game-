@@ -1,0 +1,16 @@
+six seed orbits yield 540 distinct words
+guaranteed exceptions at 15 540
+guaranteed exceptions at 16 1728
+guaranteed exceptions at 17 3672
+guaranteed exceptions at 18 6480
+guaranteed exceptions at 19 10260
+guaranteed exceptions at 20 15120
+guaranteed exceptions at 30 146880
+guaranteed exceptions at 36 327888
+guaranteed exceptions at 100 13467600
+[15, 30, 540, 540, 36, 540]
+[16, 32, 4224, 4224, 264, 4224]
+[17, 34, 25806, 25806, 1518, 25806]
+[18, 36, 129492, 129492, 7194, 129492]
+[19, 38, 582996, 581856, 30624, 581856]
+[20, 40, 2431680, 2419200, 120960, 2419200]

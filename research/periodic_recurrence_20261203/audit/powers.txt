@@ -1,0 +1,12 @@
+ababbcbacabbacc [2, 1, 1, 0, 1, 0, 0, 0]
+ababbccabacbacc [2, 1, 1, 0, 1, 0, 0, 0]
+ababbccabbacbac [2, 1, 1, 0, 1, 0, 0, 0]
+abacabcabbaccbb [2, 1, 1, 0, 1, 0, 0, 0]
+abacbccacabbacc [2, 1, 1, 0, 1, 0, 0, 0]
+abaccabcabaccbb [2, 1, 1, 0, 1, 0, 0, 0]
+zero-based half-open, current word ababbcbacabbacc
+1 loss CacheInfo(hits=8, misses=14, maxsize=None, currsize=14)
+2 loss CacheInfo(hits=702, misses=364, maxsize=None, currsize=364)
+3 loss CacheInfo(hits=31069, misses=9184, maxsize=None, currsize=9184)
+4 3-5b 8-10b 7-9a 6-9c 5-7a 4-6b 15-17c 14-16a 12-15b 11-13a 11-13b 10-12c 14-16b 13-15a 12-15c 11-13a 10-12b 9-11a 8-11b 7-9c 5-8b 4-6a 3-5c 2-4a 1-4b 0-2a 0-2c CacheInfo(hits=53464, misses=16065, maxsize=None, currsize=16065)
+single deletions winning 0

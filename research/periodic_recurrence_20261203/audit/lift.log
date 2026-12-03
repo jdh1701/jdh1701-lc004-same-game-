@@ -1,0 +1,5 @@
+input vectors 1 prime 7
+unique lift trace modulo 49 is 33
+precision 2 liftable input vectors 1 kernel dimensions {0: 1}
+unique lift trace modulo 343 is 82
+precision 3 liftable input vectors 1 kernel dimensions {0: 1}

@@ -1,0 +1,5 @@
+s 0 t -8 tried 48828125 mod5 18 mod25 21 mod125 49 mod625 3 mod3125 0
+s 0 t -7 tried 48828125 mod5 15 mod25 36 mod125 11 mod625 0
+s 1 t -5 tried 48828125 mod5 11 mod25 32 mod125 50 mod625 2 mod3125 0
+s 2 t -2 tried 48828125 mod5 6 mod25 17 mod125 13 mod625 1 mod3125 0
+s 3 t 1 tried 48828125 mod5 9 mod25 62 mod125 56 mod625 6 mod3125 0

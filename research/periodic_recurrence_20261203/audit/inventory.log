@@ -1,0 +1,4 @@
+outer 582 3146994 bytes Counter({'.py': 281, '.txt': 163, '.cpp': 46, '.md': 40, '.c': 18, '.log': 9, '.sh': 6, '.err': 6, '.start': 3, '.done': 3, '.h': 2, '.end': 2, '.out': 2, '.zip': 1}) unique 553
+python with user-specific paths 137 AST errors []
+inner 122 1018997 bytes Counter({'.log': 58, '.py': 48, '.cpp': 11, '.md': 3, '.tsv': 1, '.pdf': 1}) unique 122
+python with user-specific paths 0 AST errors []

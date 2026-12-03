@@ -1,0 +1,705 @@
+level,path,size,sha256,read_test,lines,claude_paths,mnt_data_paths,extension
+outer,samegame-handoff/README_START_HERE.md,18633,2d31c8fbfe39949a631e69a9a28dc9ec2b7ed541b7c51b60fd31d3c6bf0de47e,UTF-8,189,0,0,.md
+outer,samegame-handoff/code/part6/cert5.py,2648,543f78c824133a73e582ab1112a19899c153a26f66c8913d0de795d990236900,AST ok,62,0,0,.py
+outer,samegame-handoff/code/part6/cert5d.py,2649,fd3adef4862a88cb2334e54fbb03e8d6b8d5a839a7ff928d7788523442313d92,AST ok,61,1,0,.py
+outer,samegame-handoff/code/part13/flipclique.py,1387,7e1a1f201de6b98fae5039ca02fb2ee4e1d459b448829f3e26b6147f5b9232c8,AST ok,33,2,0,.py
+outer,samegame-handoff/code/part13/flipcube.py,4680,6b2dbf495edf0dca58751ad0f93190e074325a4e8204ae39542cf386e2a3ccc4,AST ok,106,1,0,.py
+outer,samegame-handoff/code/part2/beraha.py,3891,58afa8dfae55933a5600285e001da6d1191ce88ad4c11fa8c18635b55e58aeb8,AST ok,84,0,0,.py
+outer,samegame-handoff/code/part2/bincrit.py,1440,7a1e87b7c7a563b55dbea79190bbc174ac5a1fdaaeb379e0daedf517287b8836,AST ok,37,0,0,.py
+outer,samegame-handoff/code/part2/bivar.py,4336,6efecc4fa2f49566ff7648610d45461edd8a90fd4a84b9b5d58e53e4566cfb21,AST ok,90,0,0,.py
+outer,samegame-handoff/code/part2/bseries.py,1812,da5deeaab2f1a4807a42dac64b9851efcc57629ea5c94a429949bd4e253e0f07,AST ok,43,0,0,.py
+outer,samegame-handoff/code/part2/closure.py,2077,51370bcd9ae6b97b3be118d2956ed7f4fede95581e08f3ba2620211ee38c4fe3,AST ok,40,0,0,.py
+outer,samegame-handoff/code/part2/guess2.py,3330,05e6f6455944c2509c57002d3695c064a21813d0384545342c205a25522caf23,AST ok,72,0,0,.py
+outer,samegame-handoff/code/part2/hankel.py,2498,e28802e0a2fc157409e6f9baf99e13ccdb8f6623f6fc0c90b29f9f5057bda978,AST ok,61,0,0,.py
+outer,samegame-handoff/code/part2/irred.py,4166,4ae7ff0544ea40b08844cdb0ef3922721ef7ef5fe833b88e65235734a769f874,AST ok,108,0,0,.py
+outer,samegame-handoff/code/part2/irred2.py,1201,349c2a0624e1884fdcc48f421ca28cf776b4a16844a4529b5a7137f82dd3bb66,AST ok,32,0,0,.py
+outer,samegame-handoff/code/part2/jfrac.py,2016,525a6e9b499cee61fc9bca14404d67bcfd80b3ef9172e6c70cce9e7f9e0ba097,AST ok,49,0,0,.py
+outer,samegame-handoff/code/part2/mkbundle2.sh,552,357dc6104adc801a246545539b8c1705d0719ec0f43daed302af5c6d3220fe49,UTF-8,14,1,0,.sh
+outer,samegame-handoff/code/part2/planar2.py,857,ec54727515bc704a8ab6a998e0331cae5c447ad2e1452e3f17fdab7756f13122,AST ok,14,0,0,.py
+outer,samegame-handoff/code/part2/ratdetect.py,1488,963bde0a2f05591c40d628cd2acab1ef44127fb23bb5acad610d2bf0e486a6a4,AST ok,25,0,0,.py
+outer,samegame-handoff/code/part2/sparse.py,1432,af0b8c4b52817e1e16918d5bcf2ddd100f2654b08a2aab41125393eb44ca6b3d,AST ok,32,0,0,.py
+outer,samegame-handoff/code/part2/sparse2.py,2685,1c6fc9b03587b08ef8ab9eb757c3a2f531999b2dbe02166b48ddc53f9d6e8f0a,AST ok,55,0,0,.py
+outer,samegame-handoff/code/part2/toy.cpp,2474,69b707bc84f3bf0fc955b39eff324f4fb58a4f62fb8cc3fba1391976ac63b906,UTF-8,44,0,0,.cpp
+outer,samegame-handoff/code/part2/toy.py,1231,fc9379aae0f3f022ba41d471fadf133f13a82e8304d54bd3ebe176854757c6b2,AST ok,28,0,0,.py
+outer,samegame-handoff/code/part2/toyguess.py,2245,51b1b6ced8ffb8eea8622339d346925b55e40d387d31d7fa89dc7d0b38da6e02,AST ok,47,0,0,.py
+outer,samegame-handoff/code/part2/toyguess2.py,2018,46104b8e6273660a2fde9ad64e27d09039ead4a9e3dd8a7d6bd4e7baf1099bcd,AST ok,47,0,0,.py
+outer,samegame-handoff/code/part2/toyguess3.py,495,24c802df280918b1a1308cdcc1a21d1bb17e0807b845b6817e94c534c4ea9592,AST ok,9,0,0,.py
+outer,samegame-handoff/code/part2/wdata.py,466,6960165704c92e41af35dbe1dd525ea5b5d7ed4b0cbb01e0cfb6b98e8380ce35,AST ok,4,0,0,.py
+outer,samegame-handoff/code/part8/chk10d3.txt,177,4cf5c17de5b4a45afad2be444274d37d1577aa2067e75fabf657f70921493e9c,UTF-8,2,0,0,.txt
+outer,samegame-handoff/code/part8/chk10d5_11.txt,71,a4e738718a4831ad3bad44e6d81ed577a377f8ebf167a74ac6244b6ebdef552b,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part8/chk7.txt,475,908a53b7014be2dc1d2f9e80043673d9ec2abadecf6bf6ef6b82e33720e488f0,UTF-8,7,0,0,.txt
+outer,samegame-handoff/code/part8/chk8.txt,337,46613f6b3fee3456a6fc835301df14c91362f37e1c2af516c40418708133208a,UTF-8,5,0,0,.txt
+outer,samegame-handoff/code/part8/chk8_13.txt,129,78b38a2fc5bb3d65b74b66e95802e5d263b878c25ca20e2d55ca3dd055098a91,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part8/chk8d3_13.txt,100,f68c49f02c8ed22041361a3929eda7903feb3a1250a802a70a136e566bd50516,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part8/chk8d4_13.txt,72,7f7745ba1d722c02760570131dacaf9f4605a25be553330d8e5aaee5b2acd8d8,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part8/chk8d6_13.txt,72,657715e92cc57b30b3eaf81af74de536d4b8b9fec214f9425c2dcd39ff484a67,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part8/chk9.txt,303,0724710a3a6761a3a66a82944496f153af6494494060b9086e8f30647513081c,UTF-8,3,0,0,.txt
+outer,samegame-handoff/code/part8/chk9d3.txt,209,9aaa7b54382c9321f9ca3af56d779029e28c9cc5519b0a51ad3277ed8a7f76b5,UTF-8,3,0,0,.txt
+outer,samegame-handoff/code/part8/chk9d3_12.txt,172,cf5543663d577f35011cb399e1a648da49e71ced41b28e89ba475e390c38841a,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part8/chk9d4_12.txt,172,18429a508fbbffdc4bcf0d6b983b347e0bc4267e9f11c06b9a18685ca8247c31,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part8/chk9d5_12.txt,72,e32fb164d620e21e4b971f804f8400cac49d882fc20f2b9acac3667bf2ed6829,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part8/diag9.py,1583,92554f1331d32e508f91daae467cbe0566d9123b2d383b550608e9a4dae3d666,AST ok,28,2,0,.py
+outer,samegame-handoff/code/part8/diag9d3.py,1586,71dd0c43fb26bf0a20490654cf44a6310e5f8a87b8d28c4b7f1aa0787b1ace55,AST ok,28,2,0,.py
+outer,samegame-handoff/code/part8/diagsq.py,1888,023158669ee4e4344c09c98b1008dfaed9ac565c318fc03da32af545de7e63f0,AST ok,35,2,0,.py
+outer,samegame-handoff/code/part8/out2_base_noplat.txt,94,0321735eb1fbe4b683df55213633211e2386dd08cca8a4c5560951a3ff092ff1,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part8/out2_lexcert_chamber.txt,98,d54ca06b3ae8f57df4af2ea09b785a0819aacf860c2005dbaf430ef72f449d01,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part8/out2_lexcert_none.txt,94,e425e45a9da27d102ebc04b3c7f8bb7296ce3154e45d0aad4fce8752e0ec2309,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part8/out2_lexcert_noplat.txt,97,8d6adaa1c983e7ac76328a58e74b6d29932e52b21412690e90d7cb6b7b4b6d39,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part8/out_L_lexcert.txt,38,af114a4593324d828ef25e4c1f9097741e6f1738ffb0d0f088c699a232908bbc,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part8/out_d2.txt,617,42c6515724d15676067dce0727b18c7c4cca3f4a579290f4c74280d93d3c9534,UTF-8,17,0,0,.txt
+outer,samegame-handoff/code/part8/out_lexcert.txt,36,59ba0709dd770ae55928f771a218792b1cc8b09175fff64f6d136a802abf4939,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part8/out_nspan.txt,34,9a8d2133d97ca50dd116f6fb69ed5a71996cc91c0393f5b3911e6693b82aa507,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part8/out_rn.txt,619,1a99ebf9a69065b7db678fa3042fd899758b21c5b66b3defdcff92cacf34a4a4,UTF-8,17,0,0,.txt
+outer,samegame-handoff/code/part8/out_rnsq.txt,520,10755305d0bb6ba59347f0910cab78f8d942a2f0951335023d35042cf0958ec3,UTF-8,17,0,0,.txt
+outer,samegame-handoff/code/part8/out_rnsq_7_11.txt,64,7be8c10a38e292cad6fd845f02b4dc7e9fa4957982f18ffac747350e2104144e,UTF-8,2,0,0,.txt
+outer,samegame-handoff/code/part8/out_rnsq_7_12.txt,0,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,UTF-8,0,0,0,.txt
+outer,samegame-handoff/code/part8/out_rnsq_8.txt,50,9ab52fdbab97c9829b797d4408275487a97271948dee0030f40cec7cd88f1b58,UTF-8,2,0,0,.txt
+outer,samegame-handoff/code/part8/out_span.txt,33,cdcb734630d42da03bbffd927ea0e2cdf25a5846efe9d2b88b252a03561e282e,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part8/out_sq.txt,617,73920e919b2166b4ed7915a2c5996d04bbef7da3f7c25e68196230ce7ba784cf,UTF-8,17,0,0,.txt
+outer,samegame-handoff/code/part8/potsearch.py,1809,2ccc6e8a4bffc1bd6a865c3edcb8c118224563aa9efe94887a6ea694a237b0b7,AST ok,32,2,0,.py
+outer,samegame-handoff/code/part8/potsearch2.py,1786,95d77d563b5516a131a4f52452476885319f85c50e8aa874ef9c804622b841cb,AST ok,31,4,0,.py
+outer,samegame-handoff/code/part8/rncheck.py,2511,f7d7a6a65e6c596f2ec9391a2d4dd7166583cb55b568024cdb4a7b0c81d85d12,AST ok,42,2,0,.py
+outer,samegame-handoff/code/part8/rncheck3.py,2811,9a8e73923347e60d0667e6d611e75918879731e3331d76768cd2b508d90354d4,AST ok,49,2,0,.py
+outer,samegame-handoff/code/part8/rncheckN.py,2867,efdfc404afaa09daa829c218387b2f9420a89a8d0554280743ed78a5e3a60117,AST ok,49,2,0,.py
+outer,samegame-handoff/code/part8/rnjump.py,2163,173715e4f2009117415f5e09c444b6a1cca0bebeb6f2b1783a57fa5b4d2ff1d9,AST ok,38,2,0,.py
+outer,samegame-handoff/code/part8/rnjump2.py,2094,68add2312a5bfc1a4e4904f458b107a7ac5945989752e75d1b54160a82873f02,AST ok,37,2,0,.py
+outer,samegame-handoff/code/part8/sqjump.py,1819,19a439283873f3b24cad325df12bb7b5ec17c37ac4afe220d2105e822005475a,AST ok,33,2,0,.py
+outer,samegame-handoff/code/part15/certparity.py,1970,d3b89112ef358a7d7aff7e79ba3a94353a09678f41c43c18148dafbb26b163f4,AST ok,51,1,0,.py
+outer,samegame-handoff/code/part15/defdist.c,1444,338eddb14596a814392936383b43c02ab9e554318a72785997a1266f29875fba,UTF-8,34,0,0,.c
+outer,samegame-handoff/code/part15/defdist.txt,564,c38e1f4f0be9dc3468fe104e4d68d9be1307061ce96db9b290c6c63fde04a57e,UTF-8,16,0,0,.txt
+outer,samegame-handoff/code/part15/defneck.c,1929,3df5b5a15a1a22b2c23ee9008bed175db1084c7456e9bfc53ee418434d8a6c6a,UTF-8,45,0,0,.c
+outer,samegame-handoff/code/part15/defneck_17_19.txt,348,95c7a950003eb4b0d7231a2f1867714190c42f6971d89a8dc1f02a2c8cb8fd8b,UTF-8,3,0,0,.txt
+outer,samegame-handoff/code/part15/defneck_par.c,2110,58e4e406f1845e07550c1719a99f24dfbef00987a75cd25659b1be36bc74379d,UTF-8,47,0,0,.c
+outer,samegame-handoff/code/part15/dn20_0.txt,127,136e3cabd96af9e8591d47d0922de918202ffb33d3f4ad7043fd389fb02dde1d,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part15/dn20_1.txt,126,93dc45c2a50c585ec91e5c11b7be2366c0e191416e17a16b12f99ca4bd927434,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part15/freecum.py,3112,f27b756190957c76aa388fb35c268ad42bea6c3363d256de5cfde65bb3e09df2,AST ok,75,1,0,.py
+outer,samegame-handoff/code/part15/gamma.py,2390,e38dd076bd6500ff8ae74fecaf636b0be53221f2cfbcc1021a67572b5565a2d7,AST ok,50,0,0,.py
+outer,samegame-handoff/code/part15/hankel.py,2098,422161ad4da64d6599969e84f6e0a8412cfc98ea3dedac77f517911b4eb7a07a,AST ok,48,0,0,.py
+outer,samegame-handoff/code/part15/matroid.c,3039,79af62390bcbe141fd036ef7694fcd7f92eea7a7d8a99e6bd89d1b8d946a9270,UTF-8,60,0,0,.c
+outer,samegame-handoff/code/part15/mc300a.txt,25,8e30e96ef06edb37196ce94360776673a34818c23e86e35ffcd779204ddc004c,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part15/mc300b.txt,25,274f997f21e3d63489447b0ab6adb5e041819032abcb05e542eba64b2847da4f,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part15/mc500a.txt,23,86188d2e85f20ca2a2ee6a89d4bc70e4b7a996bc038a0f44b673c63cb3819090,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part15/mc500b.txt,23,d10c6f3a9c06df84bfa5be1f6a8db23bbc0181c083041e693f23ac29ac85730c,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part15/mc500c.txt,24,a9894ff357b886a0585403b7eaa611a6273725974e0cd2189035ed86be681854,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part15/mc500d.txt,24,f5ff6b32ccea2c3e8ee903fb8d13a3139c5497ade6c5a435df3ad85ffbe6b80c,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part15/mcdef.c,1628,958346a13ce29ded94fa6c130ddafdb2cc30844f3598543f82c525fb965c3112,UTF-8,34,0,0,.c
+outer,samegame-handoff/code/part15/n1fit.py,527,adbf1b4de9c8076b5e277ca259ab9edfc8a8b41edc35d019acd3706ae3e755fe,AST ok,12,0,0,.py
+outer,samegame-handoff/code/part15/parity.py,1194,2c2ce7fdaaa6fb1a5cfef8727735bb6aca66e7b88f567c9fbc053b1354c0af2e,AST ok,35,1,0,.py
+outer,samegame-handoff/code/part15/ratios.py,592,9ab0e3f7104036652b79ef7f6c279465c954cc815d7bb8658d0743b26399bf8d,AST ok,13,0,0,.py
+outer,samegame-handoff/code/part15/reach.py,1782,e1c7922a14de084ed7e034286bbbf42f73f836a5617f65d53bf1307e940bbf19,AST ok,49,1,0,.py
+outer,samegame-handoff/code/part15/reachstat.py,733,6d0353a7e18e9256595edd162f56ff5dd3a1a049944342c33937d6187a3e28a0,AST ok,18,0,0,.py
+outer,samegame-handoff/code/part15/rescue.c,1803,dfb06e8c4cb8730c22db4e6bf455197ad6a756a0bd320102b035a35d227cb970,UTF-8,33,0,0,.c
+outer,samegame-handoff/code/part15/rescue2.c,1784,4c9b95ef5b2ff47fccdac7cf98dcf7f2842019ca5c8f29d19ffcf5b046724757,UTF-8,33,0,0,.c
+outer,samegame-handoff/code/part15/rescue200.txt,135,19bdb4c0666bd2011fc6a45f59a29635cab4b4671865fb63228e060f303cb965,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part15/rescue300.txt,134,8554a15407b67cab097bffa2e5eafa017c2e8424334ed704811c2f4d8c4d4292,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part15/wdata.py,431,5ffe3c6cc90a310ae7f8656c37255c00ca3af5acf8c842f04ac51a56530cd6cb,AST ok,5,0,0,.py
+outer,samegame-handoff/code/part15/winlib.h,1701,a8d55cd5880e5db8110f1044c3dfbf8afc80b305d228f8422d6bd529891d5201,UTF-8,41,0,0,.h
+outer,samegame-handoff/code/part7/A5_values.txt,701,507efb9ef9e20a01557ecf2924b406be6f6f3dbf4266db9891601db2f281dd79,UTF-8,5,0,0,.txt
+outer,samegame-handoff/code/part7/A6_values.txt,501,b893ab8cd2cd6bd4506c02a79432e885a11e63c50ca8e68619c8efb4f71bcdf7,UTF-8,3,0,0,.txt
+outer,samegame-handoff/code/part7/A7_values.txt,599,4a58a460df39922b0758d6191f66135ec28f96551b86a232e5e53269cdababc4,UTF-8,4,0,0,.txt
+outer,samegame-handoff/code/part7/A8_values.txt,473,f562baf58d27aad70defa3a4c46bd50d5c18e1ef00eadff05f6e3d92df582cde,UTF-8,4,0,0,.txt
+outer,samegame-handoff/code/part7/A9_values.txt,214,ffc97cc1213b0be472efcbefc2584acc7a4a991451b4b86406d94ec30bb60bc6,UTF-8,3,0,0,.txt
+outer,samegame-handoff/code/part7/armgrad.py,1743,2fbe1341cbcb88e3b77be31851a5062e24fa5e07b17d1399c3f35c7dab58fc3c,AST ok,35,2,0,.py
+outer,samegame-handoff/code/part7/armtest.py,1543,8ebfad4a7213ccf7d406f54ba78ad14ae60e6773cac9466d147b9559a73022fe,AST ok,31,2,0,.py
+outer,samegame-handoff/code/part7/cellgrad.py,2474,ffbdc10e3defa8574fea65f6d6609e9334ec31ca43ba2cce447f9e8818681b98,AST ok,54,2,0,.py
+outer,samegame-handoff/code/part7/certlib.py,1114,831db8adde38e5a7978ebcf247302da96a408cd9d14f16c84d00f8fa2863df0d,AST ok,27,1,0,.py
+outer,samegame-handoff/code/part7/cf10.txt,77,9dcf7d196213055a790ea9ad59b4a2397d97fcbfc07ae38efe50f4b7ca8b1821,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part7/chamberfit.py,2249,23e9c847fc1b07dc5d060c2de15a45ea2a58184f3f3dd307cadceac23e7f3b26,AST ok,46,2,0,.py
+outer,samegame-handoff/code/part7/chamberfit2.py,2385,522036e77de70b74527924dd44509969cf511813521bbc6eda8d27e586a22092,AST ok,49,2,0,.py
+outer,samegame-handoff/code/part7/chamberfit2_k.py,800,00ac701793b518fdb18214553c5bdf5d08581071fc0e2f1042e09229b7f1aaab,AST ok,18,1,0,.py
+outer,samegame-handoff/code/part7/chambergrad.py,1844,4123bcb44ef5b140c1c0b178a70d4d0435cb57d7529b314240c17f9e0194fd69,AST ok,40,2,0,.py
+outer,samegame-handoff/code/part7/chambermu.py,1252,8c495dd3a01c5a4bc58872af270bcba28d5d2f5122520e83b36cf42dd2ac71a6,AST ok,30,1,0,.py
+outer,samegame-handoff/code/part7/charpoly.py,1613,8efd1f9f1d1aa9c9001793f2bcfd3ce8ec1aeb5549ceda748546bd06b4939b39,AST ok,37,1,0,.py
+outer,samegame-handoff/code/part7/checkodd.py,466,79d2ea0d7984b07b986f90983f990092ca1eb528a3528f67b921c2600ac89e9b,AST ok,11,1,0,.py
+outer,samegame-handoff/code/part7/chgrad.py,1370,9d591cf514d445be925d5d359f82475a912e46ce91d1f99fde1deffa1214d700,AST ok,29,1,0,.py
+outer,samegame-handoff/code/part7/chgrad2.py,1938,0d48d961a77c03bd38703f8bcbabebdfc046305c0a1a22519ccc1a2d23f884d7,AST ok,41,1,0,.py
+outer,samegame-handoff/code/part7/comp5.py,1073,74c605debcd9aad179bd432aeb3c79fdab56b2305b07de70c7575f3f1fd2459c,AST ok,23,1,0,.py
+outer,samegame-handoff/code/part7/descent.py,2170,b2f7393847bb4dd0198e1c50f4467e4189bf6cddaea97b08029ccf64c6e32ecd,AST ok,42,2,0,.py
+outer,samegame-handoff/code/part7/diag6.py,1459,2a362bb32cda2b6e6741ae1cda54d7df06c722d65ae4890281266da28f78fbf6,AST ok,33,3,0,.py
+outer,samegame-handoff/code/part7/diagmask5.py,1669,ad351471b2687f449e3c0c9a98c0d5a98ada82d7ae6d187d8a6c1e561cb30c15,AST ok,40,2,0,.py
+outer,samegame-handoff/code/part7/diagmask5b.py,2027,ac081c4d90fe7e727dd05280417b360fee89bbbfb7c4254b96c1b6342424c8a0,AST ok,44,2,0,.py
+outer,samegame-handoff/code/part7/diagmask5c.py,1315,180eb9a26c7f2fc1731ee0c1fbe909b2b375bba2928da2e0473f444fce42988a,AST ok,26,1,0,.py
+outer,samegame-handoff/code/part7/diagmask5d.py,1315,11a773e6fbfdcf4a2712c6fba80c1f344eef554d698d849dee1f38225dced4e6,AST ok,26,1,0,.py
+outer,samegame-handoff/code/part7/diagtri6.py,941,94f93b3489e8433a6a87cd0d67aafd7811591339adf1c5e12198252de3cd986e,AST ok,19,1,0,.py
+outer,samegame-handoff/code/part7/diagtri6b.py,1027,2a11aeda1350d5e25bf39196e47fe1b2e169e626d23a663cf980d3249289f83a,AST ok,25,1,0,.py
+outer,samegame-handoff/code/part7/diagtri6c.py,894,c53b27968349c39c9433346d413565ee71c198456854e80a5b49a0a5d75e0f99,AST ok,23,1,0,.py
+outer,samegame-handoff/code/part7/diagtri7.py,1013,c6b3ac4605c6c2c05582a5b9622b0b07f767923c930c98f9e2a6ba890b889c9e,AST ok,24,1,0,.py
+outer,samegame-handoff/code/part7/dualsets.py,4170,cc95ac0d0d09ed5e9720b0a89845f645351a9645e68fc7c340928ef46b67544f,AST ok,89,0,0,.py
+outer,samegame-handoff/code/part7/edgelaw.py,2023,f9aab622c9278d76cfe11b4dcd29709068e27d7a41a333cfcff46a81dd29372a,AST ok,41,2,0,.py
+outer,samegame-handoff/code/part7/fit5.py,2179,7b834534f2f81122fcf18f86c77ba334e1e896d15b2fd016ea1fb57b9f04db74,AST ok,40,1,0,.py
+outer,samegame-handoff/code/part7/fit5b.py,1812,9956a24ae30ab28ef93ba41076263e08c7830b384664a7dc0863eb9ae7f707a2,AST ok,31,3,0,.py
+outer,samegame-handoff/code/part7/fitg0.py,1632,92f95a04238c934fa2c2f327461ec9ab355f32790bb2e16c47c37d79fd92b737,AST ok,31,2,0,.py
+outer,samegame-handoff/code/part7/fitodd5.py,2182,740f65449dc0cab29ad35a0f98821f9ea62e31d5763ac074a371ba95c689aaf5,AST ok,37,3,0,.py
+outer,samegame-handoff/code/part7/g05.py,1175,616519799c00ac1cd398ee289f7b88fb1f6dbd1d024f741f045b254287d7cd8a,AST ok,30,1,0,.py
+outer,samegame-handoff/code/part7/g05_12_14.txt,173,e4ae997907d9da18e7a70ce0ca7505749d8cac1e67a8fd29d6e6b1a469d35ff0,UTF-8,3,0,0,.txt
+outer,samegame-handoff/code/part7/g05_15_16.txt,118,bf6756b9d9e0f94ed5916e4aa16ced0cdaefdf27ccb493f6d5873500509dc7fc,UTF-8,2,0,0,.txt
+outer,samegame-handoff/code/part7/g6.txt,629,76852e81830c8d3c8d4f8ff4198c864886de49be1e2f76453bc4c722e1abe22f,UTF-8,20,0,0,.txt
+outer,samegame-handoff/code/part7/g6brute.py,960,4b2a7c09b77e99a3c91631a9fe3af03645a953ce96d9626b08b1ab0d34d4f6a3,AST ok,20,1,0,.py
+outer,samegame-handoff/code/part7/g7.txt,501,2257bb40033dd72ef2a99c386ee55bb7aa450b2d076796fe2b5c76797bf1176b,UTF-8,16,0,0,.txt
+outer,samegame-handoff/code/part7/g8.txt,377,ea03fe5e776258d048d529732118bbbd46c8d631a2c21ec7d1d0321400590ce3,UTF-8,12,0,0,.txt
+outer,samegame-handoff/code/part7/g9.txt,180,ee4d1806bea01dda21bbf16234a504c7a1f0bc7adcf3fedfa0c433f900df8c21,UTF-8,6,0,0,.txt
+outer,samegame-handoff/code/part7/gradient5.py,3375,4a7592c437cc77ec8c492cad87028e3f34379beb19b20d4462f00c7c53b3a099,AST ok,74,2,0,.py
+outer,samegame-handoff/code/part7/gradient5b.py,3370,fd85680766352d228f79e8220be56b1862e883bca5e55a134c05d1d996295ff8,AST ok,86,2,0,.py
+outer,samegame-handoff/code/part7/gradientj.py,3729,4b3edb18dfe2e6b483d01f8aa32ea00ec2576282cac35d176849c668e21224f6,AST ok,91,1,0,.py
+outer,samegame-handoff/code/part7/gradientj2.py,2972,67db3313945e4ba90549fb5a5ee957689678b8a119abe9abcb2cc284478fd490,AST ok,63,2,0,.py
+outer,samegame-handoff/code/part7/group3.py,2187,8a7958ab7af928b3d43f7f6335054a63327171a0b85bcfa85b0d4a989d62de88,AST ok,55,0,0,.py
+outer,samegame-handoff/code/part7/holes5.py,2382,0b3b47d03fef4692f1b52865edc8dc604b48333ccc91bdc0aa7740a8b077d3f0,AST ok,51,2,0,.py
+outer,samegame-handoff/code/part7/holestats.py,1340,c1d95e0cace9c667d60a9758a39bb28c8340d2ef81f3bbeaf1c81e04da168216,AST ok,32,1,0,.py
+outer,samegame-handoff/code/part7/joint5.py,1951,9de5798623bd0affce77fc3bc20588a9d28430a376770b12aaec2dc898530c30,AST ok,38,1,0,.py
+outer,samegame-handoff/code/part7/joint5b.py,2308,d76fc750b6d6d6738d3ff3ddb0ded60d2865bc0d857ab02ff74feb9d94e5b78a,AST ok,47,1,0,.py
+outer,samegame-handoff/code/part7/joint5c.py,1109,de8fe9714caee764f8e822966f29c888fcf301efd5e295e7f7017ccde63c6f5f,AST ok,27,1,0,.py
+outer,samegame-handoff/code/part7/latconv5.py,3659,4ef1d95301e438862afd02595396015b68f2bf485afd588fa602a01d09bf62fb,AST ok,98,1,0,.py
+outer,samegame-handoff/code/part7/lattice5.py,2309,e4acb5ecad079ad023be11ca5fecc475c9be05fdeac2fb66c27b6e223d1e26e1,AST ok,54,2,0,.py
+outer,samegame-handoff/code/part7/local5.py,1915,2c626af00e20dd66e21a52ea428b036c635b0c7088b73351291bac96b55d621d,AST ok,39,2,0,.py
+outer,samegame-handoff/code/part7/maskfit5.py,2794,388d13a951b49533dfdccf490be0c1746089487e916b45fb5b8ede0cc12cfb42,AST ok,53,2,0,.py
+outer,samegame-handoff/code/part7/ord5.txt,661,f53f7ff2c45e628dc9f7f34d3a1df35158ffb97df1b2418dd3fbac4676e00391,UTF-8,6,0,0,.txt
+outer,samegame-handoff/code/part7/ord6.txt,550,dcb27e75645fdc34e8fb752ccee2ab464b336ea260822063f373546f5c5fb7b4,UTF-8,5,0,0,.txt
+outer,samegame-handoff/code/part7/ord7.txt,549,621108dc9804ce314acfac37680ad3eb59306f87e655339046069f8d44be56d6,UTF-8,5,0,0,.txt
+outer,samegame-handoff/code/part7/ord7_8.txt,117,7f692c2db603d954f96e65b6020463807c284cbbacb9698a11effbbadbf8cf7e,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part7/ord8.txt,440,6f8c469ba376abe15ad13cc0a3e9403c0c1690d70f272b5ac5dd491ee23434e6,UTF-8,4,0,0,.txt
+outer,samegame-handoff/code/part7/order7.py,2004,e68d5d2d07255d85c29577ad2db88b7b5252a4620459d875a0d43d8c48e8e6df,AST ok,40,2,0,.py
+outer,samegame-handoff/code/part7/order_all.py,693,5f3f33b5aa8875aa7006dc34015cabf1824cfac2ac919f5018fc8f870b9b66e2,AST ok,15,1,0,.py
+outer,samegame-handoff/code/part7/pairlaw5.py,1532,4fc276ad812001884113626a4b4e8bf811857fdade5b81f551f44ef4e83e6deb,AST ok,31,1,0,.py
+outer,samegame-handoff/code/part7/pg3_6.txt,130,9666b7b77c8835b18caf3498bf6316c60ae952134fb79982658358996fc2106a,UTF-8,5,0,0,.txt
+outer,samegame-handoff/code/part7/pg3_6_8.txt,31,a79118fd1ab29c8bf85d9c4022def3d462ee86caffcc12a47561d61ef251777c,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part7/pg3_6_8b.txt,31,a79118fd1ab29c8bf85d9c4022def3d462ee86caffcc12a47561d61ef251777c,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part7/pg3_7_7.txt,0,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,UTF-8,0,0,0,.txt
+outer,samegame-handoff/code/part7/plateau5.py,2744,d3c6ade8fd3d1865d9c85c78430190b32cd700cdaabab13fdfe4a95be8229a21,AST ok,48,1,0,.py
+outer,samegame-handoff/code/part7/pm10.txt,57,3d96045f005aa33c5249c3160d9f6525009aed2dff7f8ca0760d5b0df94b9a2c,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part7/pm9.txt,56,6a928bd26795ee6b23b06be880b19756000f2e0b977f2e3479dd49208f35bec0,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part7/pm_17_30.txt,338,1a5de76cf50e92582c5971cc81b4c29125edaddf4f33d20c0d501326bb970ae2,UTF-8,6,0,0,.txt
+outer,samegame-handoff/code/part7/pm_30_26.txt,11,b4a6c06672677cf0e25ec72bec83beae33305cee4b8087f168962014373b02bb,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part7/polych5.py,2994,43be4f3a2e32c88bffc1d733aabd8cfa39940964fd0d5c7ed39a8f4c76792846,AST ok,68,3,0,.py
+outer,samegame-handoff/code/part7/polygen.py,4031,ffd27f56ca8d1b3be0634b14c5fb295069f8daa2855a1f6bcf0be44d447cfe7e,AST ok,93,3,0,.py
+outer,samegame-handoff/code/part7/polygen2.py,4390,3f6650de7c549250d5433f33d65bd9c98eac9c152cf92f960c9922556174801e,AST ok,102,3,0,.py
+outer,samegame-handoff/code/part7/polygen3.py,4565,3d6814a22601d33077a086cc71d1448cacb57cbf2ae0dcf609a1dad807ef4266,AST ok,106,3,0,.py
+outer,samegame-handoff/code/part7/polygen3_k.py,541,23fc64213de429938a30f20f7534249670b9c187f7e30700f9c80b602a340e63,AST ok,12,1,0,.py
+outer,samegame-handoff/code/part7/polymask5.py,3714,ea59758c6562f658bbeedacf93b316ea248b61e6836a84d0f9a4ce4bbb0a85f4,AST ok,79,3,0,.py
+outer,samegame-handoff/code/part7/polymask5b.py,3151,778be1a9702156d19f94eb90bd28c62ef90ea903fd0415a9538e747e817cae6e,AST ok,69,3,0,.py
+outer,samegame-handoff/code/part7/polymask5c.py,3237,2341ba3f2af0a236faf606a15596cf89134f0349d70bba41ec653c4adfa4f731,AST ok,71,3,0,.py
+outer,samegame-handoff/code/part7/polymask5d.py,3911,ed3945467a29e7e7c9314f1fc95434b18bdb35c0db3def856024bc6b90414a25,AST ok,86,3,0,.py
+outer,samegame-handoff/code/part7/polymask5d_k.py,855,4b75ca48f120f88f885137ef1d4d7b3a0b91404d2d6d181532c546c2ade352cb,AST ok,19,1,0,.py
+outer,samegame-handoff/code/part7/polytri.py,6346,05bcef56d3996c857ab8a4413f4c9eec378c52fb12be44891964d5a8919d5c4c,AST ok,145,2,0,.py
+outer,samegame-handoff/code/part7/polytri2.py,6455,81e1ceef1ffc1b7404c95d98f7126d8e6d96661604ec469bcf95ef926fcb2bcf,AST ok,146,2,0,.py
+outer,samegame-handoff/code/part7/polytri3.py,6496,8c2ff92716eb10fe42ceef34f1d134524a10090c81db56170db437e0a5777b48,AST ok,148,2,0,.py
+outer,samegame-handoff/code/part7/polytri4.py,6481,8d6275a440b0387eba5e629776cd9c27338ef18b53742474c8254567932e976d,AST ok,146,2,0,.py
+outer,samegame-handoff/code/part7/polytri5.py,6522,cfbe44c1d0eee5f1fd41c29593861e9a06e6b4ec4d525e48d48d6e6d39e9b595,AST ok,148,2,0,.py
+outer,samegame-handoff/code/part7/polytri_comp.py,6794,1f4590889b6e0a32fc52c9b7896d030246ccc86ace12508381e47d08baa2d1a9,AST ok,152,2,0,.py
+outer,samegame-handoff/code/part7/polytri_nj.py,630,87d907f2840dff50aca7db08cba70cc7cc7b5ee0e6818886012817e6aa968a62,AST ok,14,1,0,.py
+outer,samegame-handoff/code/part7/polytri_tot.py,664,532fb7c6e53d3e65dcc7864a0e7e56a617690ed8070878dbff01d174b43b35f8,AST ok,14,1,0,.py
+outer,samegame-handoff/code/part7/potri7.py,954,59c4bef120e33395923ce1bcdc6f3f8e6c49a40909b2bffc0d04ce316d08f7a9,AST ok,17,2,0,.py
+outer,samegame-handoff/code/part7/ptri_even.txt,594,8fd2f97f0de56fa1a4e189b9269c3c148e795b3391cc68e602d2c997079c4f4a,UTF-8,14,0,0,.txt
+outer,samegame-handoff/code/part7/ptri_odd.txt,439,b3358f52496cdbbab9e29b389d36c6d464f01404e98a29b584a0f4c3037de5a1,UTF-8,11,0,0,.txt
+outer,samegame-handoff/code/part7/ptri_odd2.txt,191,8a06ac9fdf8d9d5da9907f42ab829c0df2fa50c1403fe8714409b91f43fefd28,UTF-8,4,0,0,.txt
+outer,samegame-handoff/code/part7/rays5.py,2891,25b7f387394fc7d6d65df1a85a2dc3b5ea601be305a5e8d590507b99a7165f16,AST ok,58,2,0,.py
+outer,samegame-handoff/code/part7/rotgrad.py,1761,13d0873b8c487c36921e69c478c1c54133b78a5d2a19af6f1f645409c7516ba8,AST ok,32,2,0,.py
+outer,samegame-handoff/code/part7/rotgrad2.py,2330,917e91c0b6d4d2d952c3e3755735c4b94cc4fc1014fb18b04bc2569bd66bc941,AST ok,45,2,0,.py
+outer,samegame-handoff/code/part7/slide5.py,1747,efff351b46f83d43876239b26ec74e08c25b8f3a962a469e85bb1e3937b80d8f,AST ok,31,1,0,.py
+outer,samegame-handoff/code/part7/slide6.py,2785,55a7e8db90bd2dae3cb4590b2bef7f2a7168a0729cd8e2926954f29f7e8786ef,AST ok,52,1,0,.py
+outer,samegame-handoff/code/part7/triples5.py,3181,ffb4cc7db65be9af916c20fcc10187a3e473320d1afd3833b4da14e9fd7e7d27,AST ok,64,0,0,.py
+outer,samegame-handoff/code/part7/tt5.py,1051,2cd2db95d9036d44b1cb1f27e2f59190921d604a50125e75ce2682ec1839285e,AST ok,26,1,0,.py
+outer,samegame-handoff/code/part7/ug6_8.txt,41,f225185a7ad392ba2621a4e301f63b06f108198084c10dffe955efab601119d4,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part7/ug7_7.txt,137,98ebe757f6cd29c6e819a6ab70525d07b5d57f0402541d54cfb7ca230c63fcc9,UTF-8,4,0,0,.txt
+outer,samegame-handoff/code/part7/uniongrad.py,1653,c773ad2d56dddc65b5e981946fcf9ab7562a93a4255d526874823f71ec86b47b,AST ok,35,2,0,.py
+outer,samegame-handoff/code/part7/uniongrad_k.py,602,1b056c67654444197539364c34b681e7c31cb2d7227641c321468dc0755fc824,AST ok,12,1,0,.py
+outer,samegame-handoff/code/part7/unitcells.py,2656,3182c88f172f3405e0bdca7c0a106c4dfb0768685ae0227361901e71c5db3336,AST ok,58,2,0,.py
+outer,samegame-handoff/code/part7/unitcells2.py,3116,b758e657e0a8aa62cb9098059ccd62511e65f7188eef70c31f87bf6e88d4d3c9,AST ok,67,2,0,.py
+outer,samegame-handoff/code/part7/why6.py,2305,26715a861b8081a146c5b8e29ba6ff2265c73075469013ae0688ceb6c6973cf9,AST ok,41,2,0,.py
+outer,samegame-handoff/code/part7/why7.py,1331,a2e227cd23d05b50a89f5c659809528c5e904c2f21eca813155b634c816e26a4,AST ok,24,2,0,.py
+outer,samegame-handoff/code/part9/blocking.py,2740,f8230057d4553ac7d3f8e7d8acf2bae985d8226e846bb57b1eee7da718f191de,AST ok,65,0,0,.py
+outer,samegame-handoff/code/part9/check18.py,1883,0f42047c24f765d08d9bcc9d7600f5ad69c83717c5480baaa744711dac827396,AST ok,34,2,0,.py
+outer,samegame-handoff/code/part9/fcum.py,2291,b505a08ffcce8a99c31e94634a08da6f62bb75aac8c17ddb3a9716a941f51e8f,AST ok,68,1,0,.py
+outer,samegame-handoff/code/part9/gammarec.py,1100,90f469c23dfb3993ad95b0035ade6e2f6edcfe7fbcd6e15cc9d20457886d0b65,AST ok,23,0,0,.py
+outer,samegame-handoff/code/part9/gfac.py,2143,bec3e5faffcd566932d9b7d7db9615623ff9f3628e8773338f2527335dc31a5d,AST ok,54,1,0,.py
+outer,samegame-handoff/code/part9/gfac11.py,2151,791e72d73c03908ad2d773f359dd028168d6bf3f6cbea67c1386b7daaa5f5132,AST ok,54,1,0,.py
+outer,samegame-handoff/code/part9/gfac11.txt,38,6297715aecd38192d99e829e7caaefc653fcb5d7c148b913532576ccb65bdf82,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part9/gfac2.py,2150,6fe527f05d227e06577266459e8d8c2925e84eb14003bd27566767c3ab0db1f5,AST ok,54,1,0,.py
+outer,samegame-handoff/code/part9/irr15.txt,843,8d2144bc8c2a7fafba492b1f96121358b4f22c9e341a97c328dd8fd9d12c72ae,UTF-8,36,0,0,.txt
+outer,samegame-handoff/code/part9/irr16.txt,7528,79ba332c2b8eb1fd7bee781b69ec53ebdce4c1178794cb98a351e236796e2253,UTF-8,313,0,0,.txt
+outer,samegame-handoff/code/part9/irr17.txt,49766,a96b967276c1c791abab14182b5580cba2a0a4dafbc4746977c9b43edcc4ebca,UTF-8,1973,0,0,.txt
+outer,samegame-handoff/code/part9/irr18.txt,0,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,UTF-8,0,0,0,.txt
+outer,samegame-handoff/code/part9/irr18a.err,0,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,UTF-8,0,0,0,.err
+outer,samegame-handoff/code/part9/irr18a.txt,2772,50d35eb91f0423a07bc938d49446e7b075e0f9db86bfe7914cfbc84dd757d292,UTF-8,105,0,0,.txt
+outer,samegame-handoff/code/part9/irr18b.err,0,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,UTF-8,0,0,0,.err
+outer,samegame-handoff/code/part9/irr18b.txt,1033,f79e1c3abbd19392b98ba15c62247d7cecee6fc0edae310384f29a8b93fa1a45,UTF-8,39,0,0,.txt
+outer,samegame-handoff/code/part9/irr3.c,7784,874021e9aec0c55522ff5d8fb1f5f9ab4111c86eb48370d55ec9a927c2e1885b,UTF-8,205,0,0,.c
+outer,samegame-handoff/code/part9/irr3p.c,7957,52818093ee184ae18b5fc74b14e7c13bb92007c09a0da8d31921ad76424733d7,UTF-8,208,0,0,.c
+outer,samegame-handoff/code/part9/lettercerts.py,1039,f3fca618a2c35cc61920470f1878945e40cc2af5ee728a15da7a582a35be97a7,AST ok,27,0,0,.py
+outer,samegame-handoff/code/part9/merge2.py,700,430b4c704893b0effb992990577e3b4ca1c2141dea6dd971952bcd83a74ba524,AST ok,14,1,0,.py
+outer,samegame-handoff/code/part9/pda.py,1560,0801d65a9e2ff987d80b4e432e0c944874f838c28745e8fe055ea007b9705d17,AST ok,44,0,0,.py
+outer,samegame-handoff/code/part9/reachstruct.py,1389,e0f5c40e1f3abf95dcd6e567cc0f5a0d3abb7075429537d636a7ac9e002f7d5e,AST ok,32,1,0,.py
+outer,samegame-handoff/code/part9/roles.py,1329,7f1512f38c333db6123c3d6bb50ec34d97e8de2f7f9443a588166f8e92bf0eba,AST ok,35,2,0,.py
+outer,samegame-handoff/code/part9/roles.txt,6159,a839c0b3194c3b7c40a1ab64e6bf746928109a351d983c067d041b5ab6797642,UTF-8,34,0,0,.txt
+outer,samegame-handoff/code/part9/rotinv.py,312,55b8c8ebd9546d42eb6403c5fc4ec850701e0f4f3f7ce998873b266c3206a376,AST ok,9,1,0,.py
+outer,samegame-handoff/code/part9/skel.py,1917,61161f9db43019accbb212856bcbd9a862277740ccf2d251a16cc4516e5f5a64,AST ok,49,1,0,.py
+outer,samegame-handoff/code/part9/skel2.py,572,9d8157ae2bde4c68887830c0918be2cc5cbb1a673f7ba7b26ee6fca94103b760,AST ok,15,2,0,.py
+outer,samegame-handoff/code/part9/skel3.py,667,ba811f2da36c9e9d77ed7c3dcd1fddcaf86b0bd6ba9a2f6ce4dbf61549e7b457,AST ok,16,2,0,.py
+outer,samegame-handoff/code/part4/anti.cpp,2341,d49cbaf6da70bfa9c7507f844e7e0a3d75e5e7a84df5b81cbdd6b31d5571ef40,UTF-8,51,0,0,.cpp
+outer,samegame-handoff/code/part4/anti13.txt,485,4248331e245762356129603e557fc59a4b9e6734b074b1dd190e0908db995f1c,UTF-8,3,0,0,.txt
+outer,samegame-handoff/code/part4/anti2.cpp,3173,01c93294670f24ce5c94bddff574297ebc70eb3884d888f5d163f14c9d3d50af,UTF-8,75,0,0,.cpp
+outer,samegame-handoff/code/part4/anti2_11.txt,558,279140e7d79d38b24326e9bae7d5830e05e26d38548faf029df765f54a8871a3,UTF-8,12,0,0,.txt
+outer,samegame-handoff/code/part4/bf4.cpp,2581,f12c0cfc609bc762bf82c452fb32bf334d1c0f8439f20c9ce993422060a9e4ff,UTF-8,62,0,0,.cpp
+outer,samegame-handoff/code/part4/bf4.txt,334,7a72be33fa1b92f35ffd27dd6bedaa77514f31ca61fe881e28f9455c0e12d7b0,UTF-8,9,0,0,.txt
+outer,samegame-handoff/code/part4/bf4_14.txt,82,b4e7ac606ea323fd814387c3a6daae0167296099d0dd0a517c4abc10882bdaa7,UTF-8,2,0,0,.txt
+outer,samegame-handoff/code/part4/c35.end,11,ec6239d69112780aa174bbf61d84905bf93ffc83607086a96d995f414463c5f0,UTF-8,1,0,0,.end
+outer,samegame-handoff/code/part4/c35.start,11,85ae9eaaca6077e36cfcd7094e5ffd0b1e4eddafb90c319d294e570f3628bfe0,UTF-8,1,0,0,.start
+outer,samegame-handoff/code/part4/c35_20.err,1696,f2deb1db29c62f3ba8d3b7204900abb038c4e5fa2d40f496303341c04acec2d1,UTF-8,56,0,0,.err
+outer,samegame-handoff/code/part4/c35_20.out,43,cdcbeda2b84e3caa475568777918938cad03724f7ab06cda2dbf512dff98adcc,UTF-8,1,0,0,.out
+outer,samegame-handoff/code/part4/c36.end,11,9877166cd45aa6b7c4a088b14ea8785f9728108b51e94f972ff0fd031fa2700b,UTF-8,1,0,0,.end
+outer,samegame-handoff/code/part4/c36.start,11,4659a35a6aa9c847ff2922476e451041d6441d3d63645057a0fd564316d9cb5f,UTF-8,1,0,0,.start
+outer,samegame-handoff/code/part4/c36_20.err,1559,a500c3f47e2da6cb70231c295fa906748828a244bea0031d698e5f462e043d11,UTF-8,53,0,0,.err
+outer,samegame-handoff/code/part4/c36_20.out,43,56a005d5a67e3eda0be95f6f3f5e8c65a3e61fb7790698fc633a58c33505d033,UTF-8,1,0,0,.out
+outer,samegame-handoff/code/part4/c36_20b.err,273,875040a29a8409c4856a2e1f075abace4d7f6cac3cde377fedb49fe104108d1e,UTF-8,5,0,0,.err
+outer,samegame-handoff/code/part4/c36b.start,11,b2d2da2d8ee0a4842a4212184f6768e9a0699c367b840cccf9f1f238c575cc5c,UTF-8,1,0,0,.start
+outer,samegame-handoff/code/part4/cb18.py,1311,46fb9a7dbc7b5d64408e0b3debaa45d771bb8c7c2a70eb2ed721c044e196e5fd,AST ok,28,1,0,.py
+outer,samegame-handoff/code/part4/ck35_20.txt,21302,602b9095f9f8010f3c69e9af74eab2995b72f0138532b8dbad5b2a4d6a94b353,UTF-8,105,0,0,.txt
+outer,samegame-handoff/code/part4/ck36_20.txt,22579,02df91129cd0b9c80f07c9adfed7181a167cb1e98aba42e722f16e65c6cb6b4c,UTF-8,105,0,0,.txt
+outer,samegame-handoff/code/part4/closed4.py,2825,fa54ee705dae5f0a21f5beecb17d35565f8a789b12bee378e4268a377086c7da,AST ok,64,1,0,.py
+outer,samegame-handoff/code/part4/dual.py,3026,4f155e436da8fd3220972974b796e2bbead6dec282a43e04e7bacf8b6225e177,AST ok,72,0,0,.py
+outer,samegame-handoff/code/part4/fam.cpp,2439,90d034264c52ebc08d0f710e853a7bca757a8944da65392d7010ce2377506e68,UTF-8,49,0,0,.cpp
+outer,samegame-handoff/code/part4/fam6.txt,227,3ec3508426fca5e1ca0d6b96ae8403bc9093c79bd1e6ea6cbeec71b1a6054e14,UTF-8,6,0,0,.txt
+outer,samegame-handoff/code/part4/fam8.txt,234,203e13e1211a4d9c3f0975c7aebd0c861226141dda9cf22308a176b64cb38d90,UTF-8,6,0,0,.txt
+outer,samegame-handoff/code/part4/famrand.cpp,2033,01a4ba3c4e1e77fe8940cfeb7f28a093130ea5fa0487cb0c36d30e0f701f553c,UTF-8,37,0,0,.cpp
+outer,samegame-handoff/code/part4/gen4.py,4277,029fee7a7346fd99265dc5b903fe13adeaf491c81336e8a9c7e5750a9f78969a,AST ok,84,0,0,.py
+outer,samegame-handoff/code/part4/gen4_32.txt,1640,9029503b90f538520a9492b877e60793a464fbdb4dc31319b043f3829c9eba65,UTF-8,15,0,0,.txt
+outer,samegame-handoff/code/part4/gen4lib.py,3391,d3f0338d733cc08359e9017849dda9400301befe305b8cec333b5581dacde568,AST ok,72,0,0,.py
+outer,samegame-handoff/code/part4/gen4t.py,5993,5695eaeafee348360c67b335981a73b584afd470910a51899944292132d4ee46,AST ok,119,0,0,.py
+outer,samegame-handoff/code/part4/gen4t_30.txt,2743,1840e38fd47056abb26992c6ac7f0a460efb4a11eeb68df5496a4a3d26604faa,UTF-8,27,0,0,.txt
+outer,samegame-handoff/code/part4/gf4.py,1632,5dcae4096c26d841dcabf3fcffd7265379a382ea7cd40f5f2803d305bf759c46,AST ok,38,1,0,.py
+outer,samegame-handoff/code/part4/gfcheck.py,2746,c6517cadfee2109e11318706111e0e88f7b205583d1c09e47e2fbb906bb44696,AST ok,66,0,0,.py
+outer,samegame-handoff/code/part4/hx.py,2860,91b8526cee2fb8519c0a1f9160d0666a9e13af6fa04b5e98b006c9e33589026e,AST ok,64,0,0,.py
+outer,samegame-handoff/code/part4/hxper.py,1679,a20433b58bcd5929d9fe23ea55e06238c22ab8237f9a26b495c52d9e2a2bbe67,AST ok,29,0,0,.py
+outer,samegame-handoff/code/part4/insper.py,2082,e358f48d878c6a366d876c92494e53a22808f52034c9aca7f8c67171a462c7d7,AST ok,50,1,0,.py
+outer,samegame-handoff/code/part4/scripts4b_extra.md,8177,a1d65b8eeeef208ae8dc031914361de8a4a4a2690fbd6413408173caa7cd2e78,UTF-8,185,2,0,.md
+outer,samegame-handoff/code/part4/words4.py,1733,ede25e4535addf25e11ac1f3f26bff367a9d658daffd881bdd247403be40ecf9,AST ok,36,1,0,.py
+outer,samegame-handoff/code/part5/chk_words.py,2862,1f2386a2440782067db71c5ca27e70678564cfc83b41fd8eb533c15a4d5f2ae2,AST ok,64,1,0,.py
+outer,samegame-handoff/code/part5/closed4.py,2825,fa54ee705dae5f0a21f5beecb17d35565f8a789b12bee378e4268a377086c7da,AST ok,64,1,0,.py
+outer,samegame-handoff/code/part5/gf4.py,1632,5dcae4096c26d841dcabf3fcffd7265379a382ea7cd40f5f2803d305bf759c46,AST ok,38,1,0,.py
+outer,samegame-handoff/code/part5/lemx.py,4257,bc6e9e5e501e6651178e1067669b30206adc042a99174e89c06fc20b30154bc1,AST ok,83,1,0,.py
+outer,samegame-handoff/code/part5/thm3.py,2084,4995d18e509a88b62fb8ad68c9959195ee2d4aae028d75f8ff6ee54f1aac6768,AST ok,36,1,0,.py
+outer,samegame-handoff/code/part5/wstat.cpp,2534,37103f732bafdafcbd043b059dae259c62395888fd78ca749152e580923e9ddb,UTF-8,54,0,0,.cpp
+outer,samegame-handoff/code/part5/wstat19.txt,1469,c4a5392e6989f6c63f7e136fd6199ed4094f1665470f446c7c291ab49a0d4733,UTF-8,54,0,0,.txt
+outer,samegame-handoff/code/part3/arith.py,1722,e437f59bb863569ecaf722c35fdfd7e4521b62a24a0389009cad65d5b08ce649,AST ok,39,0,0,.py
+outer,samegame-handoff/code/part3/bdp.cpp,6408,0968d9db55fce02069eaf55e2b08f5dd5b32d11347a3afe20fc19714d819ed43,UTF-8,95,0,0,.cpp
+outer,samegame-handoff/code/part3/bdp2.cpp,6571,88699a81bee6d0b0f2cc1678b0395aaf804632001d26f0e883932fb095981477,UTF-8,95,0,0,.cpp
+outer,samegame-handoff/code/part3/bdp26.err,261,6b21b4a1a6451265348fdf6981ff98043f27878900fe6039053013c866300f22,UTF-8,14,0,0,.err
+outer,samegame-handoff/code/part3/bdp26.txt,2015,842653d13936681ad84dbdc33e6c2f67d8926f04692df53bfce02e84ff09ccb1,UTF-8,42,0,0,.txt
+outer,samegame-handoff/code/part3/bdp3.cpp,4894,bb8caec0b6fe59752209ce905e609f9b97aa014408d5ab82cc1dfa07d3f564d2,UTF-8,69,0,0,.cpp
+outer,samegame-handoff/code/part3/bdp3_24.txt,7231,9c5bb79dec075f79fbb87ce4f09bb8f3f7d2118b4966988fdbcbac8712f3121d,UTF-8,90,0,0,.txt
+outer,samegame-handoff/code/part3/bdpj.cpp,3220,4a8ca9a9c51acd4e96aa5156e3c4ad8698936332c474c8d7fc6b1faaa692874b,UTF-8,57,0,0,.cpp
+outer,samegame-handoff/code/part3/bguess.py,3148,ecdae2e028408ae5eeda7d9c630e5612fd851170c93c1e1380403c8017cb8704,AST ok,67,0,0,.py
+outer,samegame-handoff/code/part3/bm.py,1122,23381a780ddc072f4c07d01862f639064e5c6eff16698eac9e93a16f4ec759d5,AST ok,26,0,0,.py
+outer,samegame-handoff/code/part3/bridge.py,4225,000cbeee07c5b001ff93d18ecb59f11f8ac90154d5efac98087549edd79294b7,AST ok,85,0,0,.py
+outer,samegame-handoff/code/part3/bridge2.py,1136,7484f5ffd3d14c43a73542794b176bf0255559d19ecdb1282ebb3ec7787fa434,AST ok,23,0,0,.py
+outer,samegame-handoff/code/part3/bridge3.py,2009,ffe06394933ebedc759be431c3723d4e5e2df229a07bf1692999a53a3245ae03,AST ok,44,0,0,.py
+outer,samegame-handoff/code/part3/bridge4.py,2163,d8c93fe81ad286e2129358e97f7eb45d4c48b409ff260c6bb860fed72a9311bc,AST ok,37,0,0,.py
+outer,samegame-handoff/code/part3/bridge5.py,3466,175b74905d2d5be58c2c8106b420edaa3682295c32cd688cbfee180155bcd77b,AST ok,74,0,0,.py
+outer,samegame-handoff/code/part3/bsafe.py,2695,9cc39bc27b0cb1796a48fe61284f05962d45c4cf46a183e1c5963d05b7b1efd3,AST ok,41,0,0,.py
+outer,samegame-handoff/code/part3/canon.py,2547,5c488c394fb2a61c575c1c00bf2ab870d8687d888ae1bacc5f9156ca8499f891,AST ok,63,0,0,.py
+outer,samegame-handoff/code/part3/chain.py,1798,e39c47a7f6672150cd57765fe9e0c601be83276e90291414263cb6f28bd30348,AST ok,45,0,0,.py
+outer,samegame-handoff/code/part3/corr.py,831,e7a43317ab633fc1aa670eafb1ed6ef2a1b4eb620c4473f77f55ea633450501d,AST ok,16,0,0,.py
+outer,samegame-handoff/code/part3/cw.cpp,1513,54b6736c3ead00d788fb1e8fe5de93b4de7bf8674cc28939a5f814853b77b702,UTF-8,33,0,0,.cpp
+outer,samegame-handoff/code/part3/cw8.txt,148,30d59fbec35416eaf284d8bac65aebcb6c26aac2044cde8f302ea328881ca269,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part3/cw9.txt,171,b5133a163d87784471358e02435c11daf2ac69fad94014e744b6ddfd62ae2724,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part3/d2fit.py,2253,02686e76758b3d24e7210e2ef41be9277255ceeca0c15a01a4c35e3630e15cc8,AST ok,50,0,0,.py
+outer,samegame-handoff/code/part3/dgf.py,4684,00e239ae420ba0865433bc82be5c2d191cf1b59baf5905e2369278a8b7f6b663,AST ok,89,0,0,.py
+outer,samegame-handoff/code/part3/diagfit.py,2270,5fea42a94cbc290a011d6afcef0cfb0a25e93c1cdde4fcf765dab724ec37ae26,AST ok,41,0,0,.py
+outer,samegame-handoff/code/part3/distinctS.py,944,cd412a7651cc8cc4d60197b84a55e59aeb2f521b0849dfcb778fca2be6dd1943,AST ok,21,0,0,.py
+outer,samegame-handoff/code/part3/greedy.py,1603,5f80f9806555c10cea0a33202566de28ec26f608851daea3e96c3b76854af534,AST ok,36,0,0,.py
+outer,samegame-handoff/code/part3/igniter.cpp,3009,83303ff3112ef67986edd9f2fd36cc78145feca0867d0b65af4a8b6e410ba062,UTF-8,58,0,0,.cpp
+outer,samegame-handoff/code/part3/k32.txt,213,897c7be02e93fe511ff17daf08142418906024672c174c07f45420408b1ac5d1,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part3/kdp.cpp,3727,f79cb0f7def2e625a2ac82b983afec2a2f4b9d7fb82a8972df1c0da50968beb3,UTF-8,68,0,0,.cpp
+outer,samegame-handoff/code/part3/kdptop.cpp,4313,c4bec14aba1af21c21ad232217be361df4b72401571fdd439b68d85cdc7f50ec,UTF-8,73,0,0,.cpp
+outer,samegame-handoff/code/part3/kdptop2.cpp,4503,54c790797b5fa2846fb8c52f8df7871ef7e68ba416a01aeb6f93984fd1dc604f,UTF-8,76,0,0,.cpp
+outer,samegame-handoff/code/part3/kguess.py,3164,eb2d44f67c733e04ae53e25ab5e88d583abd6deb0f934e4236205727865f0bda,AST ok,72,0,0,.py
+outer,samegame-handoff/code/part3/kguess2.py,3034,3266c20decc3f5bce14b257cc82c61bb3f886f3d5bed5fe9c3cb3350c42b7bde,AST ok,68,0,0,.py
+outer,samegame-handoff/code/part3/kguess3.py,3039,dbf598e5eb5db6ccb1048172ff3782f6e2414d2c8bdf8ef9c7204586cec1080f,AST ok,73,0,0,.py
+outer,samegame-handoff/code/part3/klang.py,2598,315c22eda43ef0c0e72c04e29b29dee6fa49892a43d48c21c9fa0f6e392c86c7,AST ok,51,0,0,.py
+outer,samegame-handoff/code/part3/ktable.txt,3203,40e48758a7df22fc64e57be4bc9d66e353ee46d8f473cb28cd1f4f632ec04920,UTF-8,32,0,0,.txt
+outer,samegame-handoff/code/part3/ktable_clean.txt,2546,0a444de685812a9558c753deb92bc9db8e47ddd94c56b06d7587c28f74a1420c,UTF-8,32,0,0,.txt
+outer,samegame-handoff/code/part3/ktop2.txt,403,bdde36aa09b1dd4a9a651be0190f34f269a444c9005edaa3065a0d49727ac0fe,UTF-8,4,0,0,.txt
+outer,samegame-handoff/code/part3/ktop3.txt,1049,b449eeebc7bf3978f264c87a3cfc28851054ae49d5ba2c96a18b0d2f21bfa06e,UTF-8,11,0,0,.txt
+outer,samegame-handoff/code/part3/kuni.py,2350,4c63f23a30618740c25cbb7747d6f42de307a94488abac0d034db7a948b7062b,AST ok,56,0,0,.py
+outer,samegame-handoff/code/part3/l2fam.py,2278,a13469b8378fa727f79d64ca01600f59427fdee95495c8007a7dceab4808ff7e,AST ok,46,0,0,.py
+outer,samegame-handoff/code/part3/maxcert.py,3170,1bc839c9ea9bdd4dc2b029c94c3a924cebd6c535117656d7661b48a845d82a1e,AST ok,67,0,0,.py
+outer,samegame-handoff/code/part3/mcA.txt,140,fcb6c44fc0bd4624e531cbbf2f06da57b4928f664a116f2528d8db130e48592b,UTF-8,3,0,0,.txt
+outer,samegame-handoff/code/part3/mcB.txt,140,a2a4a5f9d05e8942548ecbcc5f9ecab3540607b28f3c8cc8a4db79917f00f6d3,UTF-8,3,0,0,.txt
+outer,samegame-handoff/code/part3/mcK.cpp,2183,16c11fd2207afe75712d55ddd957982579b91dadee7f2044c959c99ec4f8c9f1,UTF-8,50,0,0,.cpp
+outer,samegame-handoff/code/part3/mcRes.cpp,2180,769c9e4004c5cc96346ea7614347b803c76ae7e9876a20553c6f7d53fcd1c404,UTF-8,40,0,0,.cpp
+outer,samegame-handoff/code/part3/mcV.cpp,2494,bfc866c182c1a2ed5e5d51a6860463ad02ee5701d149e7925608138696620584,UTF-8,45,0,0,.cpp
+outer,samegame-handoff/code/part3/mcW.cpp,2028,5e523557c2bffb9875f5abc736d667e88b3e676911ba2846989fc90da3d14296,UTF-8,32,0,0,.cpp
+outer,samegame-handoff/code/part3/nerode.cpp,2481,a0e92857b27e82b6f251d0881abba53997d3f839e01b6ac6d9efd11889b439a9,UTF-8,59,0,0,.cpp
+outer,samegame-handoff/code/part3/noR1.py,1464,a48b8e5d5aebbb11f890ad81469240f9742dc932a28bcf085a35f400b3fb4598,AST ok,34,0,0,.py
+outer,samegame-handoff/code/part3/parses.py,1648,b23ef799ecac6c8326079b0172546a4eceb3f31b6d1fbb760d3a08b2d35531c3,AST ok,42,0,0,.py
+outer,samegame-handoff/code/part3/parses2.py,1562,a5b26df69baee36bcd1057b9f86db5db51ef4c5f85d10e4516bd3602bf031356,AST ok,42,0,0,.py
+outer,samegame-handoff/code/part3/prec.py,1864,67de95c47a0d900eb571dc053bca8928eb67ba676e6861ade0f3596ae0a94282,AST ok,37,0,0,.py
+outer,samegame-handoff/code/part3/pset.py,3690,c92806b68fc17955c8529bb6d92b4b5e3fb132581ce555de0f8da59bd1bbd119,AST ok,79,0,0,.py
+outer,samegame-handoff/code/part3/redcert.py,3357,d1d59e352d213e3f437bc8254591be7385bfaf2a7263891f9660df711196d061,AST ok,66,0,0,.py
+outer,samegame-handoff/code/part3/runs3.py,929,dbf4764cdc5cdd743c7d289d4c28a946c9f94348f22c4a4e7d189618465c3147,AST ok,24,0,0,.py
+outer,samegame-handoff/code/part3/runs3b.py,956,a2f667f552de795ac3bff313af80c5f76e5d6a28dabcb062242a080369ff3a8f,AST ok,24,0,0,.py
+outer,samegame-handoff/code/part3/safe.cpp,2657,cf4d1c3e0d928e5163f26ce7326f358ca83a0a028291b2c1af8f3440d9621d2a,UTF-8,58,0,0,.cpp
+outer,samegame-handoff/code/part3/sitechi.py,4346,eccbee3d089b1fdacbc1b63bb7830739ebbfd06a52e4a434f344d579d2dc2661,AST ok,104,0,0,.py
+outer,samegame-handoff/code/part3/stair.py,1865,7a512235e85c9c04cac8922f21d3c7b8da209d031dbaaa024ea78b8d85faa42b,AST ok,39,0,0,.py
+outer,samegame-handoff/code/part3/subset.py,2077,3b3a30b5d84a8d62909bc3efb932a85bfaaf48a41b3b593169a9f70a1d5c6df8,AST ok,41,0,0,.py
+outer,samegame-handoff/code/part3/subset2.py,1011,f1e2c018f2588510faaba55b95fc832be2188e6672c9a32d3bf2687d1c02b567,AST ok,26,0,0,.py
+outer,samegame-handoff/code/part3/toy.cpp,2474,69b707bc84f3bf0fc955b39eff324f4fb58a4f62fb8cc3fba1391976ac63b906,UTF-8,44,0,0,.cpp
+outer,samegame-handoff/code/part3/toy8.txt,138,0d2a3c5031f01bf5bbababbff68464727a7cd59fb816a89e85c71761d734aa8b,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part3/toy9.txt,164,4d4d5ede557c2ccaa2e8d8d989ae6c5a0da78caae0a52031283b186993bab517,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part3/toyfree.py,2400,987efb5ae734b0183c6ee16ece5c943911ac2ff15788c2a551bdaeb3129b5eba,AST ok,64,0,0,.py
+outer,samegame-handoff/code/part3/toyguess.py,2245,51b1b6ced8ffb8eea8622339d346925b55e40d387d31d7fa89dc7d0b38da6e02,AST ok,47,0,0,.py
+outer,samegame-handoff/code/part3/toyguess4.py,2651,aedabc2cd2a297e064e045de16299f98c3c1d5eb43e34a213444b0b74b983abf,AST ok,57,0,0,.py
+outer,samegame-handoff/code/part3/tri.cpp,3430,65bbd549dfd14b552bdbe844b855604a0d34da6981df70958e3b5f1c4f0ced50,UTF-8,62,0,0,.cpp
+outer,samegame-handoff/code/part3/ulat.py,1661,70255988203a77bda9b52e5a6ef2c78482445f086c623aad773e0d7d6b1d57d3,AST ok,33,0,0,.py
+outer,samegame-handoff/code/part3/unsafe_ex.py,822,a627b08740fe3c07af9e72bcf79472e181da3393147c1cce55b20560dbf30ba1,AST ok,23,0,0,.py
+outer,samegame-handoff/code/part3/w0guess.py,2106,4667972fc37425fe3b735e11c27a047cadf2c33f7a4302cc0c3388f6b14e26da,AST ok,59,0,0,.py
+outer,samegame-handoff/code/part12/exfree16.py,1012,c9c02adada7d84309c4572f3ccb7c46b0607c80bbf4e60d131e512dd5654877a,AST ok,23,2,0,.py
+outer,samegame-handoff/code/part12/loopflip.py,1910,a9dc75ff0843ffdce9e6d506568d51142e8f6e62b05cf20919e29f164e0d9f29,AST ok,47,1,0,.py
+outer,samegame-handoff/code/part12/merge3.py,725,f7cf4551a7d27ea104e379282376a5c4fe2f38975e5039df7f75c3e1fe725b33,AST ok,16,1,0,.py
+outer,samegame-handoff/code/part12/ringcheck.py,1823,f075fdceee4d485e3089c1e58ebd72641481d8f2efb094b449cc80143a5bda69,AST ok,36,2,0,.py
+outer,samegame-handoff/code/part11/blockers.py,1334,29aac057e5ba9deb85e67474765547ba72de1f5d99cc0d0125d8dc26981dc0e8,AST ok,31,1,0,.py
+outer,samegame-handoff/code/part11/connect.py,2114,168f23999880cb8fd18f41565e245173cba9fdf8e840b2da307704829aac87ff,AST ok,51,0,0,.py
+outer,samegame-handoff/code/part11/facegraph.py,1740,cdeacf20e60b6f876b391cce2899110df3b195eddd7c6e776b250f014643eeb2,AST ok,39,1,0,.py
+outer,samegame-handoff/code/part11/hardblock.py,1264,e5bda7e40b58a2cf0035a36421054832d86b2a3ee4c44bd59ad1be86e7a8e191,AST ok,29,1,0,.py
+outer,samegame-handoff/code/part11/helly.py,536,08c00a8ad5469cae8ed7e036d9f2668b9845a80fe70537d4d88b84678f139f58,AST ok,13,1,0,.py
+outer,samegame-handoff/code/part11/interlock.py,1680,e8c8e31e3eb42db7134dfaebca9eeeeb4ff4b666f266c6a00b53f244d2eddae2,AST ok,38,1,0,.py
+outer,samegame-handoff/code/part11/lose2.py,832,40b77cbcff48c7c145ac6a6e785f8b54913bad6db64ac0155af918c4482f541b,AST ok,22,1,0,.py
+outer,samegame-handoff/code/part11/pade2.py,1454,46bf2da4ce945a9e982c65198284d807bf621553f72cdcf5c26dc5bb28a78f94,AST ok,26,2,0,.py
+outer,samegame-handoff/code/part11/readonce.py,3663,200fcc661b95797f0bfa8f49736c6567650258cd4c41a343845cca828659f397,AST ok,93,0,0,.py
+outer,samegame-handoff/code/part11/rule2.py,956,b69676725442ccdc30202730e5839534b09c6357df073eed6b687687498c4197,AST ok,20,1,0,.py
+outer,samegame-handoff/code/part11/softfrac.py,922,b5e86eb497afec37303f8892d8300c17f20988b7fc647480b904248a22f3ab91,AST ok,27,1,0,.py
+outer,samegame-handoff/code/part11/twocol.py,1283,2999414f8fdb3b39e87f5ea56bf1432955eb5133954904b5cfa586615e265618,AST ok,37,1,0,.py
+outer,samegame-handoff/code/part11/uq.py,1997,818df8d6bc1e1d33b3368fda74474757ec9e7a106e89e2fcf6f7e88751ea8053,AST ok,47,1,0,.py
+outer,samegame-handoff/code/part10/hankel.py,2561,0dd110755c631127097ebc50ff8236efd9b405025e9e32d87813e02cad01f892,AST ok,73,0,0,.py
+outer,samegame-handoff/code/part10/linking.py,1915,1059ac870710aaab8e570a01087e1cb8ecf6e48ed7e6f68ecebc9cf4dd21deda,AST ok,37,1,0,.py
+outer,samegame-handoff/code/part10/ncjoin.py,1372,ffc283af0d18149c55d8d799ea23c320eb4c9a92203f4fe716ded0e4a0ba9804,AST ok,37,0,0,.py
+outer,samegame-handoff/code/part10/pade.py,2465,7be94be5ef635e53811e3bb2d58f5abc186d2727d28c34c4c6eb763561ab3bb9,AST ok,47,0,0,.py
+outer,samegame-handoff/code/part10/symtest.py,1842,e50a21724dabead991151f20698d31162986554250b2a831104c1a20c1902d46,AST ok,41,2,0,.py
+outer,samegame-handoff/code/part10/winding.py,944,fb306e3cde26490f24c1b5b3a6952bf0dee0390aba393951eaafb3f4648c8888,AST ok,24,1,0,.py
+outer,samegame-handoff/code/part10/winding_out.txt,748,3841edc680b5392d0d2cfe05d62b62e3018d46116cf32d10c68076bc93f2abea,UTF-8,17,0,0,.txt
+outer,samegame-handoff/code/part1/bfs.cpp,6241,acfe86d321ff36ab6e835e4a1aade24967d77c9228894cfa1ddb1bf8cb2ef382,UTF-8,80,0,0,.cpp
+outer,samegame-handoff/code/part1/blocker.py,1830,00f17a5c1fe807310f51b8e15637aff316bfbf02e21d12d0638c59ca264c7537,AST ok,47,0,0,.py
+outer,samegame-handoff/code/part1/cand25.txt,165,a71a195051afb9c33b9ce861d4dcbc5325c1a614ea32278added8fca062a36e3,UTF-8,15,0,0,.txt
+outer,samegame-handoff/code/part1/cand35.txt,6160,91bbf06fd87f68bfee57f4480ba8a35967ac86c8c2ebc1e23858888199723b9f,UTF-8,385,0,0,.txt
+outer,samegame-handoff/code/part1/cand45.log,57,32dbd88b059655929575f66f93d71064da05d2d2e6bb56c438cc965c2effa498,UTF-8,1,0,0,.log
+outer,samegame-handoff/code/part1/cand45.txt,316575,382b54a5afdcd18f291a6835fdccf58bca28b933a41a579ae30b925231d7e603,UTF-8,15075,0,0,.txt
+outer,samegame-handoff/code/part1/census3.cpp,14242,f5b5178f2fcdf41d361e908ed0ed2d617453cbbd57abe6fbb777efc00513b1ab,UTF-8,200,0,0,.cpp
+outer,samegame-handoff/code/part1/census3_prof.cpp,14521,efdf5361db620c41221a9764cce35a1e7b51b5ca6dfcf468e10e323998f79d8c,UTF-8,200,0,0,.cpp
+outer,samegame-handoff/code/part1/census4.cpp,15728,f1cb346a4475e478fe3b96ee24cd402de60388afa6bd18cc09a2166585a1ed16,UTF-8,221,0,0,.cpp
+outer,samegame-handoff/code/part1/census4_prof.cpp,16018,2f9c98a50533884d3327f92ac630fbae886f07c4f221e8085c55b560ef8a37dd,UTF-8,221,0,0,.cpp
+outer,samegame-handoff/code/part1/census4g.cpp,16164,98760582913326cd7fe96fc4310ea1bfbb94c2b17e2666ff73182849b2a7550a,UTF-8,226,0,0,.cpp
+outer,samegame-handoff/code/part1/census5.cpp,16512,36f449720f1bd3e15246069fb07ad6c19f7d3fc7330ad7f17b5c6b3267a9e0fc,UTF-8,231,0,0,.cpp
+outer,samegame-handoff/code/part1/certtop.py,3595,39ce082dba2fb0de00c0f579c7ef4a889fc940fb8cfdf214c8f2653b753a3fdf,AST ok,82,0,0,.py
+outer,samegame-handoff/code/part1/chi.py,2596,108b1e2f3f7d73d6be1c8b7e67693209e9005ce7e436945cf29fc34f510054f2,AST ok,61,0,0,.py
+outer,samegame-handoff/code/part1/ck3_13.txt,552,310a84fd07726acef6763205fc51f751ea074f9b06fa44c5cc39e1f3b2538774,UTF-8,20,0,0,.txt
+outer,samegame-handoff/code/part1/ck3_17.txt,606,51e0ef35b8c4c6ca48483aba63fcbf043f7ed3d36197bff3c4a51ce3bfc19c43,UTF-8,20,0,0,.txt
+outer,samegame-handoff/code/part1/ck3_21.txt,677,1f413d0a4ab9a2c13d82a08b8416e7deef3b63a022e8aae16e1f4f9411bb9ff1,UTF-8,20,0,0,.txt
+outer,samegame-handoff/code/part1/ck3_23.txt,708,2cad7fafa2ff6c8c079cea06c1c394326fb62c41a3788b4b8491c272e9e2ded8,UTF-8,20,0,0,.txt
+outer,samegame-handoff/code/part1/ck3_25.txt,735,579910814514e77bc64778e92f02385b5ce0cc6dcd3ba2d1b5a7ea87ddabb7e6,UTF-8,20,0,0,.txt
+outer,samegame-handoff/code/part1/ck3_26.txt,760,488724bcc0c01fcdc5d184ace294ad7b2447736d07f1adda479500b120cdbc43,UTF-8,20,0,0,.txt
+outer,samegame-handoff/code/part1/ck3_28.txt,774,57cd1a603fca91b2fdf0eaf0f10c5a9bbb73232e3a93706812f679df48eb29cd,UTF-8,20,0,0,.txt
+outer,samegame-handoff/code/part1/ck4_10.txt,226,906c1639e505781db0c2205687375dde92a5041c478869caf7d7f416f58fc7cc,UTF-8,6,0,0,.txt
+outer,samegame-handoff/code/part1/ck4_11.txt,249,48cf19603e553a643ae2cf1417ba37dfc0d8440ad92288bdb4fadd19a5346b56,UTF-8,6,0,0,.txt
+outer,samegame-handoff/code/part1/ck4_12.txt,276,11452ddf8cbd2172a6ac839d38a60648f867293475e0892917a5d8e77b3d0971,UTF-8,6,0,0,.txt
+outer,samegame-handoff/code/part1/ck4_13.txt,292,91636afd9143ad9b39ce6ec6b91f69c806c6d090f1d5e37370b1c8c80752b941,UTF-8,6,0,0,.txt
+outer,samegame-handoff/code/part1/ck4_14.txt,310,da5495062694ed975ba2fc7da13881da29e4a87162a9ef7e9a26df707547ad9e,UTF-8,6,0,0,.txt
+outer,samegame-handoff/code/part1/ck4_16.txt,373,33cdf3d67db2fd444728ef91e8490394dd574a18ce97cf879b8ddfd2e16a5bc4,UTF-8,6,0,0,.txt
+outer,samegame-handoff/code/part1/ck4_17.txt,398,8dea967fcfdd015788e31512b3868328782cc599692121e5ff5d7b7d775700f4,UTF-8,6,0,0,.txt
+outer,samegame-handoff/code/part1/ck4_20.txt,508,a168831642cee6b6d522c73080d1d82bf08951473b504cee3872fa81512723a4,UTF-8,6,0,0,.txt
+outer,samegame-handoff/code/part1/ck4_21.txt,541,fca270884218bce5651c2d4f1e58b51ffb4f40f635c7855626e3fbcc7c14c04b,UTF-8,6,0,0,.txt
+outer,samegame-handoff/code/part1/ck4_24.txt,668,a60cc7ffb1ead5d4e981b08e8507ec2b07da018378f8a3eb5ec28b82c4f426b9,UTF-8,6,0,0,.txt
+outer,samegame-handoff/code/part1/ck4_25.txt,709,95c6f3a04612dbe6d77e224e32fc0e4bb168321b0193727f25f26e48af018a23,UTF-8,6,0,0,.txt
+outer,samegame-handoff/code/part1/ck4_28.txt,2161,49945e2c357b63e4643acc88e0d4e67ffe11f7055b5dc8b12b9fbfec57363c75,UTF-8,15,0,0,.txt
+outer,samegame-handoff/code/part1/ck4_30.txt,6059,10055d9d9427ededc683ae3542a01698b9a45cd28e94ea4260afb1da8ee872b6,UTF-8,39,0,0,.txt
+outer,samegame-handoff/code/part1/ck4_4.txt,28,cb3278800c22e88b605c4e8ec606a29a2dc7a65761c41d4de567b70868bc755d,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part1/ck4_5.txt,29,ad5086d41c4ecf820ee710887c395d0528cb9153e37d4fc7177a2d797566fc72,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part1/ck4_6.txt,29,1e994b42db57f7b003d144ae620e11e2dab8d23079f519736ba232e239938f2d,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part1/ck4_7.txt,122,7521babdb85a03bc6e0f75c0878a41ff107ff9ca16feeae1d4e4db4d0f4a0b15,UTF-8,4,0,0,.txt
+outer,samegame-handoff/code/part1/ck4_8.txt,136,d1fab28604ca8f9a7a50c8f875acf84a878c14f391c6dcb3372aeba3e5bcc6d9,UTF-8,4,0,0,.txt
+outer,samegame-handoff/code/part1/ck4_9.txt,210,4969c81896fd2b9e800abe524a9df1c6ebebba9107446b44b9b2aa8bbc31682d,UTF-8,6,0,0,.txt
+outer,samegame-handoff/code/part1/ck5_12.txt,276,11452ddf8cbd2172a6ac839d38a60648f867293475e0892917a5d8e77b3d0971,UTF-8,6,0,0,.txt
+outer,samegame-handoff/code/part1/ck5_13.txt,292,91636afd9143ad9b39ce6ec6b91f69c806c6d090f1d5e37370b1c8c80752b941,UTF-8,6,0,0,.txt
+outer,samegame-handoff/code/part1/ck5_17.txt,398,8dea967fcfdd015788e31512b3868328782cc599692121e5ff5d7b7d775700f4,UTF-8,6,0,0,.txt
+outer,samegame-handoff/code/part1/ck5_20.txt,508,a168831642cee6b6d522c73080d1d82bf08951473b504cee3872fa81512723a4,UTF-8,6,0,0,.txt
+outer,samegame-handoff/code/part1/ck5_21.txt,541,fca270884218bce5651c2d4f1e58b51ffb4f40f635c7855626e3fbcc7c14c04b,UTF-8,6,0,0,.txt
+outer,samegame-handoff/code/part1/ck5_25.txt,709,95c6f3a04612dbe6d77e224e32fc0e4bb168321b0193727f25f26e48af018a23,UTF-8,6,0,0,.txt
+outer,samegame-handoff/code/part1/ck5_28.txt,2161,49945e2c357b63e4643acc88e0d4e67ffe11f7055b5dc8b12b9fbfec57363c75,UTF-8,15,0,0,.txt
+outer,samegame-handoff/code/part1/ck5_4.txt,28,cb3278800c22e88b605c4e8ec606a29a2dc7a65761c41d4de567b70868bc755d,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part1/ck5_5.txt,29,ad5086d41c4ecf820ee710887c395d0528cb9153e37d4fc7177a2d797566fc72,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part1/ck5_6.txt,29,1e994b42db57f7b003d144ae620e11e2dab8d23079f519736ba232e239938f2d,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part1/ck5_7.txt,122,7521babdb85a03bc6e0f75c0878a41ff107ff9ca16feeae1d4e4db4d0f4a0b15,UTF-8,4,0,0,.txt
+outer,samegame-handoff/code/part1/ck5_9.txt,210,4969c81896fd2b9e800abe524a9df1c6ebebba9107446b44b9b2aa8bbc31682d,UTF-8,6,0,0,.txt
+outer,samegame-handoff/code/part1/ck_test.txt,7478,2c6b61435546ceb763771553c9f21786d7edea9843a281605d30e6b4a70699cd,UTF-8,200,0,0,.txt
+outer,samegame-handoff/code/part1/ckp.txt,2161,49945e2c357b63e4643acc88e0d4e67ffe11f7055b5dc8b12b9fbfec57363c75,UTF-8,15,0,0,.txt
+outer,samegame-handoff/code/part1/core.py,1013,40959c1f593c1e14cad6e9c10a18f6a4a9c490e58ea8cc120c6661ee70ae011f,AST ok,25,0,0,.py
+outer,samegame-handoff/code/part1/detach_test.txt,12,02cced1eb741bfacda9411ca4f6162c61c877edd1be58768c17403a3120cb8bf,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part1/finish35.sh,777,4fab043d10dcba98ad4ed61aeff50ac9409380e2a21e2d61aa63df0191f22805,UTF-8,19,1,0,.sh
+outer,samegame-handoff/code/part1/fit2.py,1358,61155f73e32ff2e5337e12b7b95ef0e2a29600dff9d2d611f0ea527c1a996332,AST ok,27,0,0,.py
+outer,samegame-handoff/code/part1/freecheck.py,1092,afef5cf1f996d425298eb20a7f36b2d9c7be19f79d1072a27a2a5368c7ede101,AST ok,30,0,0,.py
+outer,samegame-handoff/code/part1/freecount.py,1600,80ec04bcddc2bc9b22ae060e90f1a04a7efdc8c1d31856790b6d1e455e1626bb,AST ok,41,0,0,.py
+outer,samegame-handoff/code/part1/freecount2.py,896,bf269e3ea4b9d606fff43c5394df1ca4a129e5eb2d169f34037e467fd46c4ec8,AST ok,17,0,0,.py
+outer,samegame-handoff/code/part1/freecum.py,1603,2ee270fe86aaea05d7b8f2ffd7a13f8e671b6de9e8a0d9a43c472fb4b4d2388f,AST ok,35,0,0,.py
+outer,samegame-handoff/code/part1/gamma.py,1305,9a164f5cc5153bdfb55ff656ba4f770c7a2a8d38b73282c08e8b9518fcc99255,AST ok,26,0,0,.py
+outer,samegame-handoff/code/part1/guess.py,2821,0d00f1e7054e95b9ac57fc6c90dc06c084f5357a88c043b4b56cf37585b33e42,AST ok,61,0,0,.py
+outer,samegame-handoff/code/part1/irr4.cpp,3333,650364d0e015aea4d0dd63a5e524bf9ab3255b6ee0199dab36b888b383932234,UTF-8,62,0,0,.cpp
+outer,samegame-handoff/code/part1/irred.py,4166,4ae7ff0544ea40b08844cdb0ef3922721ef7ef5fe833b88e65235734a769f874,AST ok,108,0,0,.py
+outer,samegame-handoff/code/part1/irred2.py,1201,349c2a0624e1884fdcc48f421ca28cf776b4a16844a4529b5a7137f82dd3bb66,AST ok,32,0,0,.py
+outer,samegame-handoff/code/part1/irred_556.txt,1007,2180e4ff02cdf9cf956cd6b27e13ed2ecf39b72101ae01c140b69c4035b8b071,UTF-8,22,0,0,.txt
+outer,samegame-handoff/code/part1/irrsum.py,344,61900e8daffe7aa0c07726b7378eece3eb9f332ef5e133c6f0a12ff4df6449ba,AST ok,10,0,0,.py
+outer,samegame-handoff/code/part1/irrsum45.txt,69,02a572342646b988e135958b3f2e759dd1d6b022f84a8f9ce7d2b921d80d5e1f,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part1/lemmas.py,3858,004967bd63a19483d4d59bfed95186bd8ad434fa1ddd01d47d6fb2229c182168,AST ok,88,0,0,.py
+outer,samegame-handoff/code/part1/mc.cpp,2508,014d518c416bd98616802b4b59d3c4e71717ce72a29e42f5a0fec63951248a82,UTF-8,37,0,0,.cpp
+outer,samegame-handoff/code/part1/mcq.cpp,2561,4f46f7a1cd4d43744f8d38ead8ba2d1bc9272ea1f27f768da04dc20797a88205,UTF-8,38,0,0,.cpp
+outer,samegame-handoff/code/part1/mindfa.cpp,2645,ede1cf03f1cf73be951dcc1534a7bdbc9312c4ac3fc1fc35749d986b0e87ef66,UTF-8,36,0,0,.cpp
+outer,samegame-handoff/code/part1/mkbundle.sh,1042,6a620957e5b1e0a0cdbd5f9b67b0af671ecc7356c3ba3e0fa08ec970d7bfeb13,UTF-8,18,1,0,.sh
+outer,samegame-handoff/code/part1/mobius.py,882,05226bd7ba642f86bcf0d9ce1a42741ee05775759dc222febade46b2b1de8041,AST ok,17,0,0,.py
+outer,samegame-handoff/code/part1/mu.py,1524,572a975d25b19540a86caa39d3d8432643a3a965ec1940a230b3571d999c8999,AST ok,35,0,0,.py
+outer,samegame-handoff/code/part1/nccheck.py,2822,857d01faaa9ea34f51977abeb5b174172c1f170c54c470a38acea3448ccea5e6,AST ok,61,0,0,.py
+outer,samegame-handoff/code/part1/paircomp.py,1606,a26772dde3ac02ddb0739d6206d5312dda097bf751fada19a075e9dc3f155156,AST ok,32,0,0,.py
+outer,samegame-handoff/code/part1/powcheck.cpp,1571,0e1948018f4562075dd9210b6609f4167666f1500fe63ef953b5ed50d2153cae,UTF-8,32,0,0,.cpp
+outer,samegame-handoff/code/part1/predict4.py,1590,4de96454790e5ce94fbd732a5c5f600a554c7c2bb1f483261747bc7aac048b3f,AST ok,33,0,0,.py
+outer,samegame-handoff/code/part1/predict4b.py,1661,b4ecffc1bffe234021611b767e10e70e4b9adac4764c2a6aeba7e691df84ceca,AST ok,35,0,0,.py
+outer,samegame-handoff/code/part1/prony.py,1358,e3a254e36984f2b337d556e5e58bb4ebe7abb2c65c2c20048879f1dda3461a76,AST ok,24,0,0,.py
+outer,samegame-handoff/code/part1/prony2.py,2471,9a1aaa4106ce9b3e6d8192ceba005cd0df82022a26bc5b0d780ddf609433810c,AST ok,42,0,0,.py
+outer,samegame-handoff/code/part1/qpoly.py,2694,fa299fcebffa66669b667d0cf4cd022af907d5044258e6146b3382c903ebc5e6,AST ok,65,0,0,.py
+outer,samegame-handoff/code/part1/ratios.py,828,af8229a7fd7018145cd78a3b645a9b17f063aaecd49265c362706a7d46473f94,AST ok,13,0,0,.py
+outer,samegame-handoff/code/part1/ratiosH.py,1064,18a3aa0978b954d1705a0108f4d93f236ff88bdea9c5e3c87d63ea7e9f6638ad,AST ok,13,0,0,.py
+outer,samegame-handoff/code/part1/residual.cpp,3680,2b998e74a847421f96dd2d2473b81b811b337aeaf5c3ed867b3b75590c9cc954,UTF-8,48,0,0,.cpp
+outer,samegame-handoff/code/part1/rgs.cpp,1393,1d08973bd9f3eed43804a0050d8dec6cfc22ff35e180bb037d02762f58cd0f9d,UTF-8,32,0,0,.cpp
+outer,samegame-handoff/code/part1/rgs13.txt,33,5f4536c9bb2e1b1f4181e88b4273bd9a1809ad17b0247f8b41bdcb885b7f0923,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part1/rgs14.txt,40,b7b74543cd5daeae17d6e124171f471deefb99fde5969d6bab6ae5982350f502,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part1/rgs16.txt,52,347080c06698b9442e3ef23da6a86402fe738cd6fe2545539293654260a43570,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part1/rgs17k4.txt,28,f3b6863ffbb531687bba47b5b15279a5b0e0bc03d784c9cc0ac19d66214b58c6,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part1/rgs18k4.txt,29,17ef1f111680295e199fef840f43207cfd37cd7287dc0ba0908bf25cca1be562,UTF-8,1,0,0,.txt
+outer,samegame-handoff/code/part1/rgsk.cpp,1403,79839efc88b01361bc7cf41ca0b4a182b437a40f8966fab6e63a7050981ba537,UTF-8,32,0,0,.cpp
+outer,samegame-handoff/code/part1/sprofile.py,1178,3ee96aa2ed1ee8928c9ceab88d15ad3d888c16d63128acbabfacd5c6ea3f5b22,AST ok,35,0,0,.py
+outer,samegame-handoff/code/part1/traj.cpp,4400,8b90d299a551164c5d12ad2c25afbc41ded4f1e5eb16a147129f6b8d501e7990,UTF-8,55,0,0,.cpp
+outer,samegame-handoff/code/part1/transforms.py,577,814c9bb3443e3517f71b2321abbd1b5f1c71d5a70561fab9e25ab9d5c62bbaf9,AST ok,12,0,0,.py
+outer,samegame-handoff/code/part1/trie_clu.cpp,12151,3113042472d822c7718fd7bb5cb3f02939275b89ce71f192b8f7bc3203a300ff,UTF-8,247,0,0,.cpp
+outer,samegame-handoff/code/part1/trie_mt.cpp,10506,87b1dfcd1b9d4260cc54170c30e2aa9a31abbc652a3615ce40a6ccbf6a784ccb,UTF-8,234,0,0,.cpp
+outer,samegame-handoff/code/part1/trie_probe.cpp,11611,97593a74bf14dbe3fa0862e8962832d1cf9c15391b4621bbcd55e5a113395813,UTF-8,245,0,0,.cpp
+outer,samegame-handoff/code/part1/trie_prof.cpp,11070,f49e4d89bbffe15081f61bb09b83cdf08bdd58c5f235c6210495221fdc55f260,UTF-8,234,0,0,.cpp
+outer,samegame-handoff/code/part1/wdata.py,466,6960165704c92e41af35dbe1dd525ea5b5d7ed4b0cbb01e0cfb6b98e8380ce35,AST ok,4,0,0,.py
+outer,samegame-handoff/code/part1/handoff_code/profile_census.cpp,7316,844b3d4bcfeab1a2f0e378f81b0678aad35f1107112ef3e23ddf60806204c6d2,UTF-8,174,0,0,.cpp
+outer,samegame-handoff/code/part1/handoff_code/run33.log,228,3916748289dfe9fba7a18ee483df05cc9ffb5c294325702a501930189d254c2a,UTF-8,7,0,0,.log
+outer,samegame-handoff/code/part1/handoff_code/trie_census.cpp,8054,26a62ce81116c31f0b03446a112b89e331c22b04b63e172ed9f3039c08afc98b,UTF-8,212,0,0,.cpp
+outer,samegame-handoff/code/part1/runs/ck4_31.txt,16778,9e2a3cf5edf2d31707691beb5751113200b598e7cf319a89dffc6202c90abd63,UTF-8,105,0,0,.txt
+outer,samegame-handoff/code/part1/runs/ck4_32.txt,17848,7ff1a332757eb6c11a768ceb3b9438d21f452730dcbebd902570a0d81870056c,UTF-8,105,0,0,.txt
+outer,samegame-handoff/code/part1/runs/ck4_33.txt,18904,d849a580edf11792eb2d24d60f7b6648f7f4ca434716d9d97ec1cb7fcb9a82ba,UTF-8,105,0,0,.txt
+outer,samegame-handoff/code/part1/runs/ck4_34.txt,20193,55cd23d512979e3c2b807c7f559d697baaba5cab90c4cb00ef858966c11e8eed,UTF-8,105,0,0,.txt
+outer,samegame-handoff/code/part1/runs/ck4_34c.txt,20023,69129ab8bf41ce75362cdcd79cdf109b3ae5da6d65f023338f6a53c23aefdd47,UTF-8,105,0,0,.txt
+outer,samegame-handoff/code/part1/runs/ck4_35.txt,21240,b9384d9ecf5fda3128217e538e6d74cdb0d367eb4b1495efd705530693529180,UTF-8,105,0,0,.txt
+outer,samegame-handoff/code/part1/runs/driver1.done,5,d117fa006ba9208500b2930ce69cbde436c647afa917cb7396a9bc9111a46dd2,UTF-8,1,0,0,.done
+outer,samegame-handoff/code/part1/runs/driver1.sh,207,315c6cb30f831da6bb91f4eabae5bad0cbbd90639b8962cfdcc50e14f57d96e8,UTF-8,7,1,0,.sh
+outer,samegame-handoff/code/part1/runs/driver2.done,0,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,UTF-8,0,0,0,.done
+outer,samegame-handoff/code/part1/runs/driver2.sh,207,c54d013db61c9121c3287cf1b7a6230fe4415ffc9a6b297cffb042753f35c9da,UTF-8,5,1,0,.sh
+outer,samegame-handoff/code/part1/runs/driver3.done,0,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,UTF-8,0,0,0,.done
+outer,samegame-handoff/code/part1/runs/driver3.sh,149,c206924d33857c7530ec4e835f7af21d4429aa1b3fa10c16f52d09321e59b46a,UTF-8,5,1,0,.sh
+outer,samegame-handoff/code/part1/runs/out4_31.log,1770,a5c0c2202be65fca3aaaa8130fe5311de2e34310d3f1e109d080cc9a95451ab6,UTF-8,61,0,0,.log
+outer,samegame-handoff/code/part1/runs/out4_32.log,1777,558e65e4b682cee580802a8c97a8af1ae22f3e2b4f40957e60c772aeb9e18054,UTF-8,61,0,0,.log
+outer,samegame-handoff/code/part1/runs/out4_33.log,1785,7d45c0e7a7e63f7f256c3a780a2f99c400f25c0172aab64a9cf72c36aea07b9a,UTF-8,61,0,0,.log
+outer,samegame-handoff/code/part1/runs/out4_34.log,1780,7ad5962cddcd352bdea149c35c9973df3a514a95cd7b7ae7a138c9b5f75322d9,UTF-8,61,0,0,.log
+outer,samegame-handoff/code/part1/runs/out4_34b.log,141,a03405f347d90ac7b6bdad4e2116dcdba6d039de95a23d902a904247edd2f940,UTF-8,5,0,0,.log
+outer,samegame-handoff/code/part1/runs/out4_34c.log,1780,92161eab7eabcbaa2592180ec795edd03058e131599d9d4ebcee82680836349a,UTF-8,61,0,0,.log
+outer,samegame-handoff/code/part1/runs/out4_35.log,1784,99ad58d0e1167a615c89f15a75178cad4ed81855f31c76f72fdbf45b875a6236,UTF-8,61,0,0,.log
+outer,samegame-handoff/code/part14/celim.py,5447,4813e131bf1a9d21154ff356d1a488163682f19f4b06ef644e0ae6152d0ed071,AST ok,136,0,0,.py
+outer,samegame-handoff/code/part14/celim_dbg.py,670,e7bf88462fbe88b00e5ae86a93713a0c3549a0444335743ad077e4bf6e3b255b,AST ok,20,0,0,.py
+outer,samegame-handoff/code/part14/census_check.py,351,bc59a182d69527cc78b92e7cbb6c6e49bbee01ed1d374bf27232f849d6f3a1bd,AST ok,7,0,0,.py
+outer,samegame-handoff/code/part14/central.py,1381,8bbd6809145b18615968be510e0b895fd5c488f335f5308b2500d2415e045662,AST ok,30,0,0,.py
+outer,samegame-handoff/code/part14/checkR.py,728,8563a764150dc8c104a37a994f45912b275819a3559666cafb5992a1ee058b14,AST ok,14,0,0,.py
+outer,samegame-handoff/code/part14/combres.py,1603,943bec5e54bcfc6e383478880def991f7fafbee0f6689ab8509dfb8aa4143a17,AST ok,43,0,0,.py
+outer,samegame-handoff/code/part14/combres2.py,1123,b7dfa7e11c5b4410c538b9544e262389cbad6ce28176e6f1e15cefdb1b98457c,AST ok,25,0,0,.py
+outer,samegame-handoff/code/part14/deficiency.c,2706,e90064b694695e62ca973b73631a2c28bd18eae6417ea6a73dbe3af53f248bd0,UTF-8,57,0,0,.c
+outer,samegame-handoff/code/part14/defmc.c,1873,47be298062917d50222364773fa976812be9f11693681b7f099fd261f17e7cf1,UTF-8,45,0,0,.c
+outer,samegame-handoff/code/part14/exc.py,372,6c105c380f0f25ad86314f9e9cf26dc9e31395377884013ef7b79e07f104f90f,AST ok,12,0,0,.py
+outer,samegame-handoff/code/part14/extremal.py,1542,a2988bea40594e80171de7fd6ab7e9c33310ff917fc74be1f68ef0bb28d343cb,AST ok,35,0,0,.py
+outer,samegame-handoff/code/part14/f200.txt,1863,bdac49efed97091521854fe5f12e6921fec628e41daeb4a7ebc74970214dc253,UTF-8,81,0,0,.txt
+outer,samegame-handoff/code/part14/f300.txt,5832,884aff8fa95299eb1f913400ccffc42d63d328a455634a1ec643f3c00acfadca,UTF-8,243,0,0,.txt
+outer,samegame-handoff/code/part14/f60.txt,1863,b2c9f84bb4247a6c50fd2b927f0eead2b02218c10140a32438e756a84b25ac9a,UTF-8,81,0,0,.txt
+outer,samegame-handoff/code/part14/maxres.py,3400,19f825d988659baea9866112cfdb4eb0ce23900ede915f3a49cf7b229ba8042e,AST ok,90,0,0,.py
+outer,samegame-handoff/code/part14/maxres_ex.py,735,718c77b1f1cdb61a717a858fb4ca2ce6222a11b5829d89ec31fd43b5f8ecebf5,AST ok,17,0,0,.py
+outer,samegame-handoff/code/part14/maxspan.py,1457,4cef13e0a8bab95114aa7d2e24ca4aec9d617ac3c4be91013d5044cd06c51d63,AST ok,31,0,0,.py
+outer,samegame-handoff/code/part14/maxspan2.py,1388,4c38b6edbc8a1241ec6628bafc5cb10b474a80ae6b45ea376932b0b714e13dbd,AST ok,28,0,0,.py
+outer,samegame-handoff/code/part14/maxspan3.py,2163,e9490f5172c10600f92b6e177a5e8e5dd616be6144fec71ca07e13d033e47239,AST ok,48,0,0,.py
+outer,samegame-handoff/code/part14/mc.c,2965,36cf61e9f8d8050b3d91a5d9a3669b94b2f6d538b28d285e7c2f39b13fc564ca,UTF-8,54,0,0,.c
+outer,samegame-handoff/code/part14/pade_poles.py,1429,b2a290e99082a596144e34a0d343fee3a18b92f42e9418a77f9773ee636500f3,AST ok,34,0,0,.py
+outer,samegame-handoff/code/part14/powers.c,1829,11df1ced8a3bdc5632592f4c8bc6fe717655f4663c497d539cfc1abf56ea2720,UTF-8,46,0,0,.c
+outer,samegame-handoff/code/part14/powers2.c,1360,2a22032e7bcfc867c8b690612aadf88c23a6928895b8990db65b213d0a0845fa,UTF-8,25,0,0,.c
+outer,samegame-handoff/code/part14/powersq.c,1866,9778bb32d060092f348a94aaa64d41f4f55a072b336fddcedf18d9f4ac4b575a,UTF-8,47,0,0,.c
+outer,samegame-handoff/code/part14/resonance.py,2537,28c007c26c80d6bbf3ccfc85b3afaa4ad6fe2e90542ee50d1156282fb9bb8deb,AST ok,59,0,0,.py
+outer,samegame-handoff/code/part14/resonance2.py,889,5039f3472942f00fc8e4e0942174e754285dd0fa238ba8dd11d4ec27f7dc631c,AST ok,21,0,0,.py
+outer,samegame-handoff/code/part14/resonance3.py,1191,08c3703cd29334fc9db7fe4a1a515c02d08adb9c20e178a7265b2fc673e45307,AST ok,26,0,0,.py
+outer,samegame-handoff/code/part14/resonance4.py,1924,6a858ed66817fc3f32d5a291ccf96734b3aff35b32f498e6f46968b3df68373d,AST ok,51,0,0,.py
+outer,samegame-handoff/code/part14/safe.c,1736,dee878aa6d7837875ade56a415aac297314fce662d1a413ed41974fb9efac37a,UTF-8,36,0,0,.c
+outer,samegame-handoff/code/part14/signlen.py,2238,d53a7b91617038007211de4231c8f0e6c2859be0b03b652c56a17e1bed2c5c0a,AST ok,54,0,0,.py
+outer,samegame-handoff/code/part14/sitecert.py,2999,1728ed8c31d69d2e1d838533788fca9916ebeba8065230a8d34544117900307c,AST ok,76,0,0,.py
+outer,samegame-handoff/code/part14/symcert.py,1928,866d4d68e4ebde38a6c9135b77f13a9a8650b0a51a2112835c1bf8b684ecf5df,AST ok,51,0,0,.py
+outer,samegame-handoff/code/part14/symkappa.py,1815,bd5135bf61a5f18fe4cc80b68938facafe1370a8c1eede38f92ddcd0388791fa,AST ok,46,0,0,.py
+outer,samegame-handoff/code/part14/vcount.c,1529,264f5719c47ddbed368ad7704cfba1693c07d38c9debf0cd1c67632164f80d31,UTF-8,36,0,0,.c
+outer,samegame-handoff/code/part14/wdata.py,431,5ffe3c6cc90a310ae7f8656c37255c00ca3af5acf8c842f04ac51a56530cd6cb,AST ok,5,0,0,.py
+outer,samegame-handoff/code/part14/win.c,2393,05498a93a5808808aef4848ebc0ffd540ddc4e5b3f4064fc2ea7b5b624abb0f5,UTF-8,55,0,0,.c
+outer,samegame-handoff/code/part14/window.py,3106,2c64b6aecba5ad2c6d5dd575618392e311ecd273e88aaa1b8c6d69eaca72e3e4,AST ok,71,0,0,.py
+outer,samegame-handoff/code/part14/window2.py,815,fadf0493e61b2e1a40b63e5701d613f276f45f44c6f05f9b3ec8a65d504e3a51,AST ok,19,0,0,.py
+outer,samegame-handoff/code/part14/window3.py,912,02880bcf93ffb1a30bfcdd2ebbaad31472733a9ba512849b5a3e1ccdf22889c6,AST ok,24,0,0,.py
+outer,samegame-handoff/code/part14/window4.py,1557,59df58074971aade127f1a9caaf64101329fe73380bb74f428ea430e2f3966d5,AST ok,42,0,0,.py
+outer,samegame-handoff/code/part14/winlib.h,1701,a8d55cd5880e5db8110f1044c3dfbf8afc80b305d228f8422d6bd529891d5201,UTF-8,41,0,0,.h
+outer,samegame-handoff/original_handoff/Same-Game-context-checkpoint_3.zip,746862,6a0e956e78c05d377d945ab6b2f638e36d2bf9ed9228e9c5b440e58bfb1de3b0,container,0,0,0,.zip
+inner,research/Frontier.md,26711,4f2087ee0dc12f96ea5f200e259e8fe2d84b26aebee65a8a90303fd080c8e8f5,UTF-8,95,0,0,.md
+inner,research/Research.md,233016,d6039daf4c9d3d23ad5571ffbeadbb4e6838dee025dd4b55983d58e1a3804253,UTF-8,1093,0,0,.md
+inner,research/START-HERE.md,7721,db018ae1dbc2758117172869d21b5c079912585d8b77f4d632f7fe8f1c10a5f2,UTF-8,98,0,0,.md
+inner,research/active_necklace.cpp,2426,2623de9ddeaf4ca7e6224b27ac55b614bb1947fc0b7ae4a2c21f6a10cc1cdccf,UTF-8,72,0,0,.cpp
+inner,research/active_necklace.log,253,593db7d25f48d7c911af96496f9e960c4118bf8bb89dddd7f13019a1ed0c5076,UTF-8,25,0,0,.log
+inner,research/active_orbits.cpp,2779,bee2d1400cac36885fd3284d1e51430cb2d811d9f2ad726d4a813b48393f142b,UTF-8,84,0,0,.cpp
+inner,research/active_orbits.log,237,534f84298d38371168fd6317bcfbcf88fdd1da9d65519680abf048fb98519079,UTF-8,24,0,0,.log
+inner,research/audit_boundary.log,860,dfea79413fb44972c5f37d5c85af72e08644f0389a2f98f085549b6f3798f1df,UTF-8,18,0,0,.log
+inner,research/audit_boundary.py,1854,158c5daf9a0f926627c8a9a5cf7ad08dbd9b84e6485a5ef6196d19bc3715f277,AST ok,55,0,0,.py
+inner,research/audit_classes.log,291,53ffab27e14d4ac65250c5a4e4b86522e517a2d31bbf280ad0dd53a8b98cf272,UTF-8,3,0,0,.log
+inner,research/audit_classes.py,2365,c86a0512bc59e81f571c84ce9cc003fca7564a9d10fab6525017d606a3facc1c,AST ok,75,0,0,.py
+inner,research/audit_deficit.log,1100,d9fd978afcbbe1fc75e178662dd4d084d1ad720405ac1c3b1a96af9a01ea9cda,UTF-8,11,0,0,.log
+inner,research/audit_deficit.py,2304,c164084099a09a982e4d8d40dbd01523a899a8c661b23d1f12229fe77bd02f81,AST ok,61,0,0,.py
+inner,research/audit_items.log,119,f7471e5feae634946c2b7cb60fe166c4d02be5a763e74af47e132494e664915d,UTF-8,3,0,0,.log
+inner,research/audit_items.py,1823,fd78f22a44f33357c48a6b909f6aa14418c7c2337fd7c3ae734a40ca47f02b88,AST ok,44,0,0,.py
+inner,research/bad_pairs.log,901,57f27c80ccb343925d3f11c8207d4519396b2d3204d92b074e613006e80427e3,UTF-8,7,0,0,.log
+inner,research/bad_pairs.py,3151,3e49e3b2bddce2fae416795fc4276b5a624c1198b47a2830632d7601ee38df18,AST ok,91,0,0,.py
+inner,research/binary_median.log,1125,ce5b46ecf43cfb60f0bba5006b7a16b1353a25c3f35c24257ff061dbc81f288d,UTF-8,18,0,0,.log
+inner,research/binary_median.py,1424,ab693d87ff001266913605064e32ac46d294839b49eb2cc59b5714753f40644b,AST ok,45,0,0,.py
+inner,research/classes.py,692,8e82af36d35d7802dd33acadd93bc4eaa7b66f060ed1cac6e591825e46ad33ee,AST ok,18,0,0,.py
+inner,research/collide.log,798,365f5cb0354a6f4f67cfeb6400eb3b048b1110b8f8c4109e53ee75fa9f738d63,UTF-8,7,0,0,.log
+inner,research/collide.py,1104,cfa5dd0df6229fb25c40e46242cd40225131380e6dd3559cbe279fcfaa8b27b5,AST ok,33,0,0,.py
+inner,research/counts.tsv,1061,5a5b835f737c4c8ea5459908cbedb9d47548a7aef1c341978e8815a0b5fc5fa1,UTF-8,34,0,0,.tsv
+inner,research/critical_mixed.log,1306,1f728fa87b15dbc23be75d04008d024248092634ffdc907c6b12566f1b259ee3,UTF-8,14,0,0,.log
+inner,research/critical_mixed.py,1144,8fc1c0e8fc37bdc1259f8fc2e41f58d83fef747897851b9cb5966d80db6ccd92,AST ok,27,0,0,.py
+inner,research/deficit.py,4578,1f96a46326467018f7816e12420e682ac411308c57de20fcb6578476cd92fd77,AST ok,132,0,0,.py
+inner,research/deficit_one_experiment.log,1165,5c6fa6ace9efd838c1c9d3294ed31a5911c2161ff8b41bf0310f1e5e56dad55e,UTF-8,15,0,0,.log
+inner,research/deficit_one_experiment.py,4593,4c243696ee480208feb0d5009db8ea9512377597406152e47d30d80783c48f19,AST ok,110,0,0,.py
+inner,research/delayed_powers.cpp,2591,8b6e01933735cad6c929945ce197b42267b1c25f8e73d77f2c162657ffb75584,UTF-8,78,0,0,.cpp
+inner,research/delayed_powers.log,541,34ad8c50de51764b8db7d79dbdf49b5a2860c7db47ab29b8f6a15d7359dff6a2,UTF-8,22,0,0,.log
+inner,research/delayed_powers.py,1299,697d694da37184b576717e8bcb564a2ac72f17820a15642a405f514d8ffd810f,AST ok,36,0,0,.py
+inner,research/disjoint.log,63,4efc9bdcafd0cad451d98a43d9f245360a9a35cca81e29dba3d23209d6951c4d,UTF-8,4,0,0,.log
+inner,research/disjoint.py,717,48a78181734add70af401b2d1e5981d4a4f9a90991b6301a1bfdc835d848b43a,AST ok,22,0,0,.py
+inner,research/endpoint_memory.log,616,8c6dc2157e224f307c0db96ac95b1b861a04a20f38ce3985e7a9a5ea05b03d51,UTF-8,12,0,0,.log
+inner,research/endpoint_memory.py,1792,db6ddd6280630db18eec23ae0c26e426099e044a0f2c6cecfbe578eeedddd4a5,AST ok,54,0,0,.py
+inner,research/frozen_clockwise.log,720,e5863639bf4911fb775fba1fb47c72e734241f5e97f632d6ebf4afc0daa03440,UTF-8,7,0,0,.log
+inner,research/frozen_clockwise.py,2160,69f1d369906f19fdbc8b460186779575dfb4ba201223f56746480421a4065fd6,AST ok,74,0,0,.py
+inner,research/gap_statistics.log,260,87c7045fe91d4e05cab76536154279cff7956f3b90357d8aa2ecede30b7b6372,UTF-8,3,0,0,.log
+inner,research/gap_statistics.py,2486,2cb46dca478c880e742ae38534ce8c33ed715c86e5d2b70729c73cb53413857a,AST ok,62,0,0,.py
+inner,research/gauss17-vectors.log,105,2ff200614cdea4f12ad9532453ac8e8e7c3e05b12ce29e9254bad4a796e7061c,UTF-8,2,0,0,.log
+inner,research/gauss18-seven-lift.log,217,87db453d4a0f35698d73f2af8d55e1fba74036426738cb62661dd4f6278c203c,UTF-8,5,0,0,.log
+inner,research/gauss18-seven-vectors.log,110,38d3f4225769da325b625c03dde1f7811f918f1d3f161500a01a6b5a10baca75,UTF-8,2,0,0,.log
+inner,research/gauss18-vectors.log,628,ecf7839fb4d2f0e64b2df867fc27f0b049f7d18090b72cc8b64b70cfdfdee554,UTF-8,16,0,0,.log
+inner,research/gauss19-five-lift.log,111,fd7ef96aa183b34b86ec6bc8b27564b870645e1b85a60be65d8f80fb1d9fa056,UTF-8,2,0,0,.log
+inner,research/gauss19-five-vectors.log,5067,cddb45ee1b61451603502447068c262d106d20af84d3f2141b2472e74fb7741c,UTF-8,129,0,0,.log
+inner,research/gauss_lift.log,335,345039814f7f514276feeb5ba077241650d21d2d73ee160c6c448b183cd0a9fd,UTF-8,6,0,0,.log
+inner,research/gauss_lift.py,3632,9def0494c6111d524e1f600de75a82b98a819c7d5f4d18ffc69faf8d209dd6eb,AST ok,84,0,0,.py
+inner,research/gauss_order.cpp,3333,a3158a0e073e97452b4658ff80af9e9967f1205775c021381c07a8939fcfcd30,UTF-8,88,0,0,.cpp
+inner,research/greedy_positive.log,121,885a6b1abb995e5773e51234e72f545d2ccfc8fecf7885fd28408e20c0378063,UTF-8,8,0,0,.log
+inner,research/greedy_positive.py,749,ee8a4f88145fe831edd7a05d8575c3944afc9cc975186e7b1a7432fdc9bfc0d7,AST ok,25,0,0,.py
+inner,research/halves_reference.cpp,3909,66e16a2fbcafa52281ce853f5889a1a6fafb62f897b2dc33a66c8a314bf62101,UTF-8,93,0,0,.cpp
+inner,research/height.py,641,f82bb9ee059896382a8fba8eb6a453d33def9ac0056944907b9f35e2867d99b6,AST ok,22,0,0,.py
+inner,research/height_runs.py,577,9aac25a3d7befa97275d3d5cd8ecf81a34bcef5aedea4185e299542178eaa37d,AST ok,20,0,0,.py
+inner,research/island_growth.log,269,d92ffcd339bc3b8dd25af3864ed910b3c72a458c45fe46d82a651de60aa5ac00,UTF-8,5,0,0,.log
+inner,research/island_growth.py,1344,d89a76bd8f9f9675ea913cc2264388fa9422d1c3faaddf60ba63ece4dadf5c7c,AST ok,41,0,0,.py
+inner,research/joint_gaps.log,497,53efb22f990330bdc6cc04a659b4936abc62162677fb69a98dc4467e0aae8811,UTF-8,27,0,0,.log
+inner,research/joint_gaps.py,4810,ecca59b7074dd64ab72139e6d39f998c7086eda9514d60b074f6cd011e3d0919,AST ok,132,0,0,.py
+inner,research/leaf_trees.log,450,b763787f6e61d785cdaa1b21426e7f1b5cb386727aa21bbe2aabb095a829c94e,UTF-8,10,0,0,.log
+inner,research/leaf_trees.py,2584,b64284fde844466b468548c235ac8d6267c8cf4d67a1bd51b0ba8cd27e397088,AST ok,93,0,0,.py
+inner,research/length31_independent.log,86,59851bd7a529c05d26c916ef59aa266c63641a67824468af19eac5eab492b11d,UTF-8,2,0,0,.log
+inner,research/lift_cycles.log,548,4698f7eec0bf5cadf96f9ea19db104727f83bb571261880db9887bfa587d01cb,UTF-8,6,0,0,.log
+inner,research/lift_cycles.py,3427,3b69dd504f577fdc89b21bc02c4699e7743468e5bb10063a8aed8d1aa8ca0701,AST ok,82,0,0,.py
+inner,research/long_runs.log,183,0c53ded63ebcf386361a537706f1b9634e10f0b71072f4bacb0d39eb211f3e76,UTF-8,2,0,0,.log
+inner,research/long_runs.py,2421,7393431459e0cf3a52b4154656c36a09aecf1d521805ed864aff002d7f52873a,AST ok,62,0,0,.py
+inner,research/loop_erasure.cpp,2441,ee17e94eefc158b7b728d5926a9b0d408d87a9f367aa4b5b4ae7ab744c12f5d4,UTF-8,79,0,0,.cpp
+inner,research/loop_erasure.log,124,06be5c7c5583fbf90fc42b8f1a18051fb242f260856625f50df05711e2364372,UTF-8,5,0,0,.log
+inner,research/marker_witnesses.log,680,8476846271ae61dfe04295f65ed8fe7c2ddc9d19da21e0bcd1f65dd7a234da32,UTF-8,11,0,0,.log
+inner,research/marker_witnesses.py,2171,6d884ace0a2429fe05f30725a417daa74ba5ca0feef58e34e3cffa7dc59dad1a,AST ok,63,0,0,.py
+inner,research/midpoint_boolean.log,442,feb2a4f63c82effd0096f6ec982b9607e6569e920ade6010f06a9a64a6f104bf,UTF-8,7,0,0,.log
+inner,research/midpoint_boolean.py,2374,55285bc1b05777488e386514839d4be3c287ebf4d17b35649c1518e3435c8726,AST ok,66,0,0,.py
+inner,research/midpoint_shells.log,383,3aeb2e33aa5c4abd0fc9e737c9778a41e707458272a4b75951795a53e8bdec2d,UTF-8,8,0,0,.log
+inner,research/midpoint_shells.py,1883,9b0a0bf3130ad70332b21e0072e9c63e54665e66bce9b779052bef11699c5afd,AST ok,54,0,0,.py
+inner,research/mixed_rows.log,261,785475bedca78bb4962e6a031ff551414e008e6b9cd2dbcecce75d2e478eac09,UTF-8,21,0,0,.log
+inner,research/mixed_tiles.log,827,a3b8299890df47097b59d50e52ff848b297b66f486c1259a3011a46890e39bc0,UTF-8,12,0,0,.log
+inner,research/mixed_tiles.py,3780,8283c3ac263d084586792dec7454fc4da2e86c5b3eba6fb76ca5d4a3e949b108,AST ok,91,0,0,.py
+inner,research/normal_probe.py,1970,43a8e1a3f28469dfac70f92ee2df73daba2dfd4c5ab5c178cab1da91cc114db0,AST ok,58,0,0,.py
+inner,research/one_island.log,1737,494a43d8a7e08a2f3e727f51610b8dd8e55217d329c64da0bd16d5451937c138,UTF-8,39,0,0,.log
+inner,research/one_island.py,3844,d45e81fd199e2f304c028f5c2919d445fb9afc16b2a00dfe8dcd11600031e3cf,AST ok,100,0,0,.py
+inner,research/one_loss_transfer.log,525,146ac819ea677dee2a2dcdfd2efc675f3521d7f4ddb6495a10d36097e7fcd7a5,UTF-8,37,0,0,.log
+inner,research/one_loss_transfer.py,8408,5edf76f2c0cda5e9b63e3f7578cea03513c56d3720e2ca503323df94257bee0d,AST ok,238,0,0,.py
+inner,research/overlap_rank.log,481,630963258047a8653a398ec93a8240c1b51b6a4af968d6ca9589338f56c5e182,UTF-8,39,0,0,.log
+inner,research/overlap_rank.py,1786,abc93b91cb9a07e61622e4571de3b9cdd55bd4b3f992f26ef708fad51422f5bb,AST ok,56,0,0,.py
+inner,research/period_cores.log,106,2e7b5099fb17f61c262467d9ad30497fe12b76c87c04792611d8a17ae57d5834,UTF-8,2,0,0,.log
+inner,research/period_cores.py,2256,61a010eb2c7268964daef4772105af7ce772b64de5be7d45b2571f6ff6bdc163,AST ok,63,0,0,.py
+inner,research/period_escape.log,740,52378d947667c92a4ba0d560abecc5daa8309d0e34aec896a00b62ebf97dab70,UTF-8,15,0,0,.log
+inner,research/period_escape.py,3101,c8f4e80a38283d0d574f06d74a9cf4d890d75f3d375b4f9d1898782522265638,AST ok,94,0,0,.py
+inner,research/period_min.cpp,1362,864693ec11e38b09525a2e7cc1eee5bc08b40bfe3120e3e048e56b72d9796dc2,UTF-8,41,0,0,.cpp
+inner,research/period_profile.log,448,00efaae529352c69a780855db21b205d6a27cf767574a9271c09f126a8d456f6,UTF-8,6,0,0,.log
+inner,research/period_profile.py,2927,8371153143e816b6de711b3ef9f9be59bfcbbe8f156d722881f927f75259952a,AST ok,81,0,0,.py
+inner,research/period_reflections.log,82,3224f80c1cee004a6ab51697ff251a0bcd3e04cb75792e1b951920eedd574fc8,UTF-8,1,0,0,.log
+inner,research/period_reflections.py,2457,6d3056630b1c06431d1042008d9fed95e31a3fe8c0f31076e4986c7687ca1664,AST ok,68,0,0,.py
+inner,research/positive.log,707,edb357d24cd29dd6f1b4325d788b017771baed093fe440fd1710656398659321,UTF-8,7,0,0,.log
+inner,research/positive.py,925,3ade1546c89ae65b5d36ce8d26ca1e5e730ae14e6cd6539368224fe59cd58710,AST ok,30,0,0,.py
+inner,research/profile_census.cpp,7316,844b3d4bcfeab1a2f0e378f81b0678aad35f1107112ef3e23ddf60806204c6d2,UTF-8,174,0,0,.cpp
+inner,research/profile_census.log,402,576c454f15947a25b20779833d1345861da1a34eb174d5aeacbefe3af5d06f51,UTF-8,6,0,0,.log
+inner,research/project_probe.log,153,d6c89f4764f85ca121b271552c10f387b2abbfa2165f59be82f44af26511b6e4,UTF-8,12,0,0,.log
+inner,research/project_probe.py,807,50cb8c195fc7a27264b1b9111b792ba960c9539d6ebcae80b81d82edd6995ba8,AST ok,24,0,0,.py
+inner,research/pump_search.cpp,1063,3de675ed490ea301a902ed75fb01c6cf6caa3a1e1f7f9dfeaa4595c55b2c1091,UTF-8,23,0,0,.cpp
+inner,research/pump_search.log,31,871d9f16fd151b6b7a240127c26d490e8fedc86cc63e74457141e73b76055593,UTF-8,1,0,0,.log
+inner,research/recurrence_lattice.log,263,c8fa22c33784498c71c72fe4c61fe9f7277d94b85b9231641bb9d42cb6eefd71,UTF-8,4,0,0,.log
+inner,research/recurrence_lattice.py,4830,0025db2589b1bcc173d66e25457431477189f109dd367c4d5b904e1dbf02819a,AST ok,127,0,0,.py
+inner,research/saturated.log,875,728f7d2e4d84b5843ac8c7cdcab31cfe847abd9befe956b8296b27b95f7e9b1f,UTF-8,10,0,0,.log
+inner,research/saturated.py,2628,cf38cafc5435130c47f14026b877efccedbb9eb8afc1603c575f6f1b507c7c4c,AST ok,75,0,0,.py
+inner,research/single_bad_gap.log,196,ed03df2d4bdade85d4e2ad65f24541666e1da2942638f0c8f78c1b07f1ee01c1,UTF-8,2,0,0,.log
+inner,research/single_bad_gap.py,1369,4fba8d91907ae17d35b9c7370d2ceb79aeb846f37aa34bd572b3931e7b1fa2bc,AST ok,36,0,0,.py
+inner,research/slots.log,153,c2417076bf1b88e5ad75e7040823bc4b8e2afd76368a2cdf80d046ac92d04f87,UTF-8,5,0,0,.log
+inner,research/slots.py,1382,f68105105d7ce7dd51e66b9357cfab374766daafa01434912f1bbf2592bc735f,AST ok,35,0,0,.py
+inner,research/solitary_marker.log,284,4de3cd8f5e1f29c537f86d3bbf92782b023a334e4e76be39d9acd044c461b617,UTF-8,26,0,0,.log
+inner,research/solitary_marker.py,2945,555396b107fbc9f82d39c5e28ff32d20d8eebecc86fff0181aa85764e5574e35,AST ok,82,0,0,.py
+inner,research/sparse_lambert.log,139,6f2816bc65fad9f1ee811413a8cdc3cdb61f5be8a73aed7940925063d200e2be,UTF-8,2,0,0,.log
+inner,research/sparse_lambert.py,1813,351cd511308b44fec036f066dc4280f5e5a4bd394a476730f1fe457fe9500045,AST ok,57,0,0,.py
+inner,research/subsets.log,68,42799c05ec2c5f12949d0f8ec38ac17f43ae5f1052c45b1f38444b8b5d9f566c,UTF-8,2,0,0,.log
+inner,research/subsets.py,2186,710484512466ac226ced49e15ac7e543728939ca87b31c9874b258b137138ff2,AST ok,68,0,0,.py
+inner,research/target_excess.log,543,8353a94ad1df86637674a4097cde9d24df820748755ec49dcba1edc25597f684,UTF-8,12,0,0,.log
+inner,research/target_excess.py,1419,b473e0aebd3cc7287cb295eec2acda5e167fc7383bc71e87a4531ed51228d0bb,AST ok,41,0,0,.py
+inner,research/trie_census.cpp,8054,26a62ce81116c31f0b03446a112b89e331c22b04b63e172ed9f3039c08afc98b,UTF-8,212,0,0,.cpp
+inner,research/trie_census.log,354,d1e9813d98587373c74b4b964e52ae9caa97506ddeb0ee2bd6003b89df0e9b56,UTF-8,6,0,0,.log
+inner,research/twisted_square.cpp,3886,091c98ad044c89ec16f9f448005e67816261c5273915a0faf1500b5326d2df0b,UTF-8,98,0,0,.cpp
+inner,research/twisted_square.log,132,87146cc3f5dbe2a771a72260a6b68c00a52722cc3847077fd218793dc67cdd51,UTF-8,2,0,0,.log
+inner,research/two_island_lambert.log,236,12ad38908ca070aacb12c05d0f8a07ad4b2c30a85b5dc00f53f8c382cf3c0826,UTF-8,4,0,0,.log
+inner,research/two_island_lambert.py,3827,3d78f1498dd53e0e3ec43f65924109b4f7dfb9bdfbd76635665679d4a841a76e,AST ok,118,0,0,.py
+inner,research/Same-Game-context-and-winding.pdf,566115,11fc880cf96a20b7e2456c5cf0d1fed4905298058cbcfadab6d2a05633ea7584,PDF,0,0,0,.pdf
+outer,samegame-handoff/docs/samegame-five-runs-algorithm.md,5192,1773c2ac9b94a8e7ab987f879f5c217d1fb94083d7ea6c10c00a90c2b81be488,UTF-8,73,0,0,.md
+outer,samegame-handoff/docs/samegame-four-long-runs.md,22729,501e1790637787764e9c90116185981a838d6089f700554f377341725db9f24e,UTF-8,310,0,0,.md
+outer,samegame-handoff/docs/samegame-four-runs.md,19731,13aab76031280b23883ff5eef17148776eb4d789b4ea51cbc621c00212189962,UTF-8,284,0,0,.md
+outer,samegame-handoff/docs/samegame-inherent-ambiguity.md,15999,8f67c42e317e385da3e6ad31b2d26b7251c8b047cddecbf0ad39780b9818b87f,UTF-8,234,0,0,.md
+outer,samegame-handoff/docs/samegame-local-formula.md,6782,3892bd77ac1ef8d0e8a11b8462732822a23be28d211cbed8e12fa47d284604e9,UTF-8,91,0,0,.md
+outer,samegame-handoff/docs/samegame-scripts-10.md,33381,dce0e11981414e1a9dcc79aa184ee9cdbe9a71246041c44686769c601ffba815,UTF-8,873,21,0,.md
+outer,samegame-handoff/docs/samegame-scripts-11.md,69825,8dac74cd3c07b09f1c4900dcb30a9b62648c70d45a41467b8daa06e1b678fb4f,UTF-8,1826,0,0,.md
+outer,samegame-handoff/docs/samegame-scripts-12.md,9209,2fd5b76bb81f62a19feafbe4e9eebbf25b845670f6c411c0d3af08bfc7ca7972,UTF-8,224,2,0,.md
+outer,samegame-handoff/docs/samegame-scripts-13.md,9077,3e0c6415bd77436df80795dfd1fe9df0e450b0c4e926a931f5daf40fcba923d9,UTF-8,202,1,0,.md
+outer,samegame-handoff/docs/samegame-scripts-2.md,19255,fe6b78ac692fab509e1d9551c362ea6c82b12715b73aa1276045dde5bfc162d0,UTF-8,441,0,0,.md
+outer,samegame-handoff/docs/samegame-scripts-3.md,47585,cb8d5219da0f00c4c3a539604c147ce28a55f0b401d5346e42e56757c9609ef6,UTF-8,1023,1,0,.md
+outer,samegame-handoff/docs/samegame-scripts-3b.md,14779,5158cc454d0916fe5433147b00df48ea144f8355d3b7eed04cab5ae6280a0bc0,UTF-8,266,0,0,.md
+outer,samegame-handoff/docs/samegame-scripts-4.md,17772,ccbfdbab81535169c247d61ba79fc61f3c45ae073553a12e3814f0dd32296312,UTF-8,414,0,0,.md
+outer,samegame-handoff/docs/samegame-scripts-4b.md,30668,0005ebb686b42ff6c545f51b7feb1b343d40d65f555d2475ae19630d5064a317,UTF-8,693,3,0,.md
+outer,samegame-handoff/docs/samegame-scripts-4c.md,17032,790fa1f5c1b07a38f6988af75aae90e5a50b4e3843db165e8e46454db34e8410,UTF-8,379,2,0,.md
+outer,samegame-handoff/docs/samegame-scripts-5.md,16921,ba658b0d858076fe6aeeedd5859eb4ff50a000bb9a369d8423b6c93f6545141b,UTF-8,377,6,0,.md
+outer,samegame-handoff/docs/samegame-scripts-6.md,155382,17617f538679f034fdd603ae5cd58cb4191161d01ed3f535bbe9d26ea9a7d902,UTF-8,3624,116,0,.md
+outer,samegame-handoff/docs/samegame-scripts-7.md,20404,615fa8f1fbc883f4bbab8d3fc927e8e34c4e8373557f46e21bbefcd313e9accd,UTF-8,404,22,0,.md
+outer,samegame-handoff/docs/samegame-scripts-8.md,36426,40531a0a65edd0182fe8e26b26f403f6d22e65d8ef66b2e03daa830279306c18,UTF-8,986,15,0,.md
+outer,samegame-handoff/docs/samegame-scripts-8b.md,2805,bd273a789c34d8a6fc4792172b40b2b038d443ece498b8e7f896c5e1483d4f21,UTF-8,56,2,0,.md
+outer,samegame-handoff/docs/samegame-scripts-9.md,12351,f2aaf4bc41206990a005b24bae590b813eef1a7852e1e34345a359011b45362d,UTF-8,317,5,0,.md
+outer,samegame-handoff/docs/samegame-scripts.md,40091,d48f51fc1c3b6b5c5f60ff8e798e40d745474dd74dbd550d53fafb938ae40e2f,UTF-8,959,0,0,.md
+outer,samegame-handoff/docs/samegame-slide-lemma.md,6184,41f05b3ff41b138155fc2c4d27e4fe127573fada335df27570f29ffcbc6f817e,UTF-8,76,0,0,.md
+outer,samegame-handoff/docs/samegame-state-part10.md,9596,9af5677ad8a0b913fd7fed390841a58a23a26bb73222bbcb6bf4107719221d96,UTF-8,128,1,0,.md
+outer,samegame-handoff/docs/samegame-state-part11.md,15448,83a663afaed2606cab13b136dc20474bfa90621539d915611ed4f1d66fdaeb55,UTF-8,211,0,0,.md
+outer,samegame-handoff/docs/samegame-state-part12.md,15604,f74dbaba0513ce8a26879c3dca9bff9755285e57837308604eb36e6796d96389,UTF-8,185,0,0,.md
+outer,samegame-handoff/docs/samegame-state-part13.md,16520,343a2c2c14c0f821291bb9b38628b84996f921495a5352f87bc0d2ffc5d16ae4,UTF-8,188,0,0,.md
+outer,samegame-handoff/docs/samegame-state-part14.md,12211,cccb34c6ccff866727784d8d76bfc32ec51ca8e0914d42d8bb78ede7e8f04631,UTF-8,169,0,0,.md
+outer,samegame-handoff/docs/samegame-state-part15.md,11214,2b8733988611531adbf40706968ae78da2078b63d2d364ea7031dad6d926a05e,UTF-8,154,0,0,.md
+outer,samegame-handoff/docs/samegame-state-part2.md,8755,f54581380fb511427541a183f803acb03ff18a135cc37e45b0cd7d4d68181610,UTF-8,114,0,0,.md
+outer,samegame-handoff/docs/samegame-state-part3.md,25708,7e0a59022000c83ac2af52eba8ef32f14aa0d03e7665a002866bb2ae2a392e40,UTF-8,225,0,0,.md
+outer,samegame-handoff/docs/samegame-state-part4.md,16574,9ac0bfd8f2f0155289af20a4ea5c1a070ed348e19c6cc860a2d48c7885f74e8b,UTF-8,222,0,0,.md
+outer,samegame-handoff/docs/samegame-state-part5.md,12509,de9cdeccb34b2586b5c49f865b395dbb81c394cb127340a320d0c53ae69a5909,UTF-8,158,2,0,.md
+outer,samegame-handoff/docs/samegame-state-part6.md,12150,8c25657a8df72eaaefc0c34fe5c7c1d101ac4854a85a17d82ad3c4ff2805381d,UTF-8,150,0,0,.md
+outer,samegame-handoff/docs/samegame-state-part7.md,6944,07d6804abbe64507f726a984d396bcaf34432754ce5ecd7c87d0f2b38841c698,UTF-8,104,0,0,.md
+outer,samegame-handoff/docs/samegame-state-part8.md,6510,ec9164cfaa594fc7c7b6031500bcac1002b6cae63dedbf4de4ef8f93e0d595ac,UTF-8,90,0,0,.md
+outer,samegame-handoff/docs/samegame-state-part9.md,11345,bd529296eea1048e9e3f8515d8975215126c3266107ef9c087ee503fa9ddd00c,UTF-8,162,1,0,.md
+outer,samegame-handoff/docs/samegame-state.md,16830,eb74ac8b16d136a6718fbb0c3b2922c973a998d001e2182dea601e13ac15c7a7,UTF-8,212,0,0,.md

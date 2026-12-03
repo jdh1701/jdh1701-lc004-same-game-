@@ -197,3 +197,7 @@ Status words inside these folders follow the WORKBOARD vocabulary (PROVED-LEAN, 
 - [`validate_direct_grammar_dfa.py`](../research/validate_direct_grammar_dfa.py)
 
 </details>
+
+## Periodic activity and recurrence bounds
+
+- [`periodic_recurrence_20261203`](../research/periodic_recurrence_20261203/) includes the handoff review, exact replays and subsequent work on the eventual recurrence order.

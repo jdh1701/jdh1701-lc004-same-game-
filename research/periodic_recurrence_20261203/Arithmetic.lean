@@ -35,6 +35,13 @@ theorem trace_obstruction (c : ℤ) (hl : -54 < c) (hu : c < 54)
 theorem order_budget (r d k : ℕ) (hr : 19 ≤ r) (hd : 2 ≤ d)
     (hb : 1 + r + d ≤ k) (hk : k ≤ 22) : r = 19 ∧ d = 2 ∧ k = 22 := by omega
 
+theorem order_from_exclusions (r u d k : ℕ)
+    (base : u ≤ r) (degree : 2 ≤ d) (budget : 1 + r + d ≤ k)
+    (last : r = u → d = 2 → False) : u + 4 ≤ k := by
+  by_contra h
+  exact last (by omega) (by omega)
+
+#print axioms order_from_exclusions
 #print axioms quadratic_list
 #print axioms trace_obstruction
 #print axioms order_budget

@@ -190,4 +190,74 @@ theorem active_square_counterexample :
 #print axioms all_from_six
 #print axioms no_single_deletion
 #print axioms cube_loses
+
+/-- Upper bound on the number of old stack cells that can be removed. -/
+theorem enough_input {s w t : List (Fin q)} (h : FusionEval s w t) :
+    s.length ≤ w.length + t.length := by
+  induction h with
+  | done _ => simp
+  | push _ _ _ ih => simp only [List.length_cons] at *; omega
+  | pop _ _ ih => simp only [List.length_cons] at *; omega
+  | stay _ _ ih => simp only [List.length_cons] at *; omega
+
+/-- The slack is input length minus stack height. A push spends two
+units, a stay one and a pop none. Only completeness is needed for rejection. -/
+def possible : List (Fin q) → List (Fin q) → Nat → Bool
+  | [], _, _ => true
+  | a :: w, s, b =>
+    if s.head? = some a then
+      possible w s.tail b || (decide (0 < b) && possible w s (b-1))
+    else decide (2 ≤ b) && possible w (a :: s) (b-2)
+
+theorem possible_of_eval {s w : List (Fin q)} (he : FusionEval s w [])
+    (b : Nat) (hb : s.length + b = w.length) : possible w s b = true := by
+  induction w generalizing s b with
+  | nil => rfl
+  | cons a w ih =>
+    cases he with
+    | push _ hn h =>
+      have hx := enough_input h
+      simp only [List.length_cons, List.length_nil] at hb hx
+      rw [possible, if_neg hn, Bool.and_eq_true, decide_eq_true_eq]
+      exact ⟨by omega, ih h (b-2) (by simp only [List.length_cons]; omega)⟩
+    | pop _ h =>
+      simp only [List.length_cons] at hb
+      rw [possible]
+      split
+      · rw [Bool.or_eq_true]
+        exact Or.inl (ih h b (by omega))
+      · rename_i e
+        exact (e rfl).elim
+    | stay _ h =>
+      have hx := enough_input h
+      simp only [List.length_cons, List.length_nil] at hb hx
+      rw [possible]
+      split
+      · rw [Bool.or_eq_true, Bool.and_eq_true, decide_eq_true_eq]
+        exact Or.inr ⟨by omega, ih h (b-1) (by simp only [List.length_cons]; omega)⟩
+      · rename_i e
+        exact (e rfl).elim
+
+set_option maxHeartbeats 40000000 in
+theorem fifth_loses : ¬ RawMaxErases (copies seed 5) [] := by
+  intro hw
+  have h := possible_of_eval ((raw_max_win_iff_fusionEval _).mp hw) 75 (by decide +kernel)
+  have e : possible (copies seed 5) [] 75 = false := by decide +kernel
+  rw [e] at h
+  contradiction
+
+theorem spectrum (k : Nat) (hk : 0 < k) :
+    RawMaxErases (copies seed k) [] ↔ k = 4 ∨ 6 ≤ k := by
+  by_cases h6 : 6 ≤ k
+  · exact ⟨fun _ => Or.inr h6, fun _ => all_from_six _ h6⟩
+  · have hk5 : k ≤ 5 := by omega
+    interval_cases k
+    · exact iff_of_false seed_loses (by omega)
+    · exact iff_of_false square_loses (by omega)
+    · exact iff_of_false cube_loses (by omega)
+    · exact iff_of_true power4_wins (by omega)
+    · exact iff_of_false fifth_loses (by omega)
+
+#print axioms spectrum
+
 end LC004.PeriodicRepair

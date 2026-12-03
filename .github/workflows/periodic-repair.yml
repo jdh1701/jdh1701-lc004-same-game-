@@ -1,0 +1,47 @@
+name: Periodic repair certificates
+on:
+  push:
+    branches: [research/periodic-recurrence-20261203]
+    paths:
+      - 'research/periodic_recurrence_20261203/*.lean'
+      - '.github/workflows/periodic-repair.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  kernel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/cache/restore@v4
+        with:
+          path: |
+            ~/.elan
+            .lake
+          key: ${{ runner.os }}-lean-v4.19.0-${{ hashFiles('lean-toolchain', 'lakefile.toml', 'lake-manifest.json') }}
+      - name: Restore Lean and pinned dependencies
+        run: |
+          if [ ! -x "$HOME/.elan/bin/elan" ]; then
+            curl https://elan.lean-lang.org/elan-init.sh -sSf | sh -s -- -y
+          fi
+          export PATH="$HOME/.elan/bin:$PATH"
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          lean --version
+          lake exe cache get
+          lake build LC004.FusionStack
+          git diff --exit-code -- lake-manifest.json
+      - name: Check each new proof with the kernel
+        run: |
+          set -euo pipefail
+          dir=research/periodic_recurrence_20261203
+          for src in "$dir"/*.lean; do
+            echo "Checking $src"
+            lake env lean -DwarningAsError=true "$src"
+          done
+      - name: Replay arithmetic and provenance checks
+        run: |
+          python3 scripts/check_provenance.py
+          python3 -B research/periodic_recurrence_20261203/audit/check.py
